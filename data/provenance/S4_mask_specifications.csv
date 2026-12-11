@@ -1,0 +1,25 @@
+modality,family,attack_v20_1_basis,operator,rate_or_parameter
+E1,MCAR,-,each event lost independently with probability r,10-90%
+E1,MAR,-,"loss probability rises with the observed event volume of the 60-s bucket (collector buffer loss), scaled to mean r",10-90%
+E1,MNAR,-,"loss probability depends on the hidden event's own type (process, file, registry, network, script x3-4; access and image load x0.5), scaled to mean r",10-90%
+E1,T1685.005,Clear Windows Event Logs,every event of one channel before a clearing time; clearing event 1102/104 dropped,time quantile 0.2 to 0.2+0.7r
+E1,T1685.005-keep,Clear Windows Event Logs,"as above, clearing event kept",as above
+E1,T1685.001,Disable or Modify Windows Event Log,one channel silent from a switch-off time,switch-off quantile 0.9-0.8r to 0.95
+E1,T1685,Disable or Modify Tools,Sysmon provider silent from a switch-off time,as above
+E1,T1690,Prevent Command History Logging,PowerShell script-block (SCRIPT) events silent from a switch-off time,as above
+E1,T1070.004,File Deletion,"file-creation artefacts (FILE_WRITE, FILE_TIME) of a share r of dropped files removed",share r of files
+E1,T1070.006,Timestomp (simulated only),"times of a share r of file events shifted by +-1 h to 3 years; causal-order rule flags them, then treated as missing",share r
+E1,benign-rotation,benign,"oldest part of one channel overwritten, no clearing event",quantile 0.1 to 0.1+0.8r
+E1,benign-size,benign,newest part of one channel not written (size limit),quantile 0.9-0.8r to 0.9
+E1,benign-restart,benign,all channels silent for a span holding a share r of events,share r
+E1,benign-outage,benign,one channel silent for a span (collector outage),share r
+E1,replay,D1 legacy labels mapped to v20.1,events the real action would destroy without forwarding (clear: channel before t; disable: channel after t; file_del: creation artefacts),from markers
+E2,group-loss,group loss,1-3 plugin groups dropped (failed or partial acquisition),-
+E2,T1014,T1014,"groups psxview, modules, callbacks dropped (missing) or set to a training benign record's values (tampering), 50:50",-
+E2,T1055,T1055,"groups malfind, ldrmodules dropped (missing) or set to a training benign record's values (tampering), 50:50",-
+E2,T1055.012,T1055.012,"groups malfind, ldrmodules, dlllist dropped (missing) or set to a training benign record's values (tampering), 50:50",-
+E2,T1564,T1564,"groups handles, svcscan dropped (missing) or set to a training benign record's values (tampering), 50:50",-
+E3,group-loss,benign,"one node group dropped (SECTION, IMPORT_DLL, STRINGS, BYTES or HEADER)",-
+E3,T1027.002,Software Packing,"one import library kept as a 2-5-function stub, the others dropped; every section entropy 7.2-8.0",-
+E3,T1027,Obfuscated Files or Information,"strings group: 5-50 strings, distribution scaled by 0-0.3",-
+E3,header-tamper,header tampering,8 header fields permuted,-

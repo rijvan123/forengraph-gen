@@ -1,0 +1,11 @@
+Method [reference],Values,E1 edge F1 [95% CI],E1 recovery ratio R [95% CI],E1 TPR at FPR = 1% [95% CI],E2 memory: nRMSE; PR-AUC at 1% base rate,"Gap detection AUC, T1685.005 (E1)"
+ForenGraph-GEN (this work),measured,"0.172 [0.142, 0.204]","-0.002 [-0.007, 0.000]","0.135 [0.104, 0.174]",5.90; 0.964,0.860 (gap/tamper detector)
+HGT one-shot (R2) [C142],"measured (S5 tier R2, re-implemented)","0.214 [0.177, 0.250]","0.001 [-0.007, 0.007]","0.166 [0.122, 0.206]",-,-
+R-GCN (R2) [C059],"measured (S5 tier R2, re-implemented)","0.197 [0.162, 0.233]","0.029 [0.011, 0.053]","0.152 [0.110, 0.194]",-,-
+"TGN, official code [C052]","measured (reproduced, same slots)","0.106 [0.084, 0.130]","-0.002 [-0.007, 0.000]","0.077 [0.055, 0.101]",-,-
+"MAGIC, official code [C154]","measured (reproduced, same slots and gap test)","0.080 [0.059, 0.109]","0.000 [0.000, 0.000]","0.059 [0.042, 0.096]",-,0.462 (graph-level kNN rule)
+"CSDI, official code [C141]","measured (reproduced, same E2 masks)",-,-,-,6.66; 0.986,-
+"kNN imputation, k = 5 (R1)",measured (S5 tier R1),-,-,-,5.88; 0.983,-
+HunterAgent [C143],reported (own benchmarks; preprint),mean F1 0.861; precision >= 0.84 at 70% log wiping (own attack-trace benchmarks),-,-,-,-
+"MeMalDet, complete evidence [C127]","reported (D2, temporal split)",-,-,-,"accuracy 0.9882, F1 0.9872 (reported); our complete-evidence detector PR-AUC 0.990 (measured)",-
+"MOTIF LightGBM, complete evidence [C128]","reported (D4, 5-fold CV, closed set)",-,-,-,family accuracy 0.724 (reported); E3 temporal open-set kNN accuracy 0.089 (measured),-

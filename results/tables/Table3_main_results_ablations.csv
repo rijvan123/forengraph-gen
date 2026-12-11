@@ -1,0 +1,24 @@
+Tier,Method,Edge F1 [95% CI] / nRMSE,MRR,"Edge-time error (s, median)",CRPS,Recovery ratio R [95% CI] / downstream,FIR (pooled),Attack-path recall / F1 (E1); coverage (E3),Holm P vs ForenGraph-GEN
+E1 proposed,ForenGraph-GEN,"0.17 [0.14, 0.20]",0.46,105.5,0.34,"-0.00 [-0.01, 0.00]",0.81,0.06 / 0.01,ref.
+E1 R2,R2 HGT one-shot,"0.21 [0.18, 0.25]",0.48,72.9,0.37,"0.00 [-0.01, 0.01]",0.72,0.08 / 0.02,0.007
+E1 R2,R2 R-GCN,"0.20 [0.16, 0.23]",0.47,79.5,0.40,"0.03 [0.01, 0.05]",0.87,0.08 / 0.02,0.016
+E1 R2,R2 TGN-style,"0.12 [0.10, 0.14]",0.40,53.6,0.41,"0.00 [0.00, 0.00]",0.95,0.23 / 0.02,0.007
+E1 R2,R2 GraphMAE-style,"0.19 [0.16, 0.23]",0.48,76.4,0.41,"-0.00 [-0.01, 0.00]",0.90,0.05 / 0.02,0.042
+E1 R1,R1 common neighbours,"0.04 [0.03, 0.06]",0.29,0.1,0.20,"0.00 [0.00, 0.00]",1.00,1.00 / 0.00,0.007
+E1 R1,R1 Adamic-Adar,"0.04 [0.03, 0.06]",0.29,0.1,0.20,"0.00 [0.00, 0.00]",1.00,1.00 / 0.00,0.007
+E1 R1,R1 last-seen parent,"0.04 [0.03, 0.09]",0.30,0.0,0.20,"0.00 [0.00, 0.00]",0.00,0.27 / 0.00,0.007
+E1 ablation,"ForenGraph-GEN (2 epochs, K = 5)","0.14 [0.10, 0.16]",0.42,65.2,0.38,"0.01 [0.00, 0.03]",0.82,0.06 / 0.01,ref.
+E1 ablation,Two-stage (lambda = 0),"0.14 [0.11, 0.17]",0.42,72.0,0.38,"0.01 [0.00, 0.02]",0.96,0.07 / 0.01,1
+E1 ablation,lambda = 1.0,"0.13 [0.10, 0.17]",0.43,71.9,0.38,"0.01 [0.00, 0.02]",0.78,0.06 / 0.01,1
+E1 ablation,No time encoding,"0.14 [0.10, 0.17]",0.43,68.1,0.39,"0.01 [-0.01, 0.03]",0.57,0.05 / 0.01,1
+E1 ablation,Single node/edge type,"0.10 [0.08, 0.13]",0.39,81.6,0.36,"0.00 [0.00, 0.00]",0.00,0.05 / 0.01,0.32
+E1 ablation,No mask-type conditioning (unconditioned generator),"0.14 [0.11, 0.17]",0.43,65.2,0.40,"0.00 [0.00, 0.00]",0.30,0.03 / 0.01,1
+E1 ablation,No cross-channel context,"0.13 [0.10, 0.15]",0.42,66.8,0.38,"-0.00 [-0.01, 0.00]",0.56,0.07 / 0.01,1
+E2 memory,ForenGraph-GEN,"nRMSE 5.90 [1.67, 9.46]",,,0.35,"PR-AUC@1% 0.964 (degraded 0.938, complete 0.990); R 0.50",,,0.0005
+E2 memory,CSDI-style diffusion,"nRMSE 5.95 [1.81, 9.49]",,,0.63,PR-AUC@1% 0.875,,,
+E2 memory,MICE,"nRMSE 6.92 [3.97, 10.13]",,,2.30,PR-AUC@1% 0.851,,,
+E2 memory,kNN (k = 5),"nRMSE 5.88 [1.56, 9.44]",,,0.25,PR-AUC@1% 0.983,,,
+E2 memory,train mean,"nRMSE 5.95 [1.83, 9.49]",,,0.87,PR-AUC@1% 0.938,,,
+E3 PE,ForenGraph-GEN,"nRMSE 1.31 [1.30, 1.33]",,,,"kNN family acc. 0.085 (degraded 0.089, complete 0.089); R undefined (complete = degraded)",,0.965,
+E3 PE,kNN (k = 5 files),"nRMSE 1.03 [1.02, 1.05]",,,,,,,
+E3 PE,train mean,"nRMSE 1.07 [1.06, 1.09]",,,,,,,

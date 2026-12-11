@@ -1,0 +1,42 @@
+{
+ "samples": 3095,
+ "families": 502,
+ "families_with_1_sample": 154,
+ "families_with_ge_10": 89,
+ "nodes_per_graph_median": 14.0,
+ "nodes_per_graph_max": 38,
+ "edges_total": 55488,
+ "feature_dims": {
+  "FILE": 10,
+  "HEADER": 92,
+  "SECTION": 21,
+  "IMPORT_DLL": 49,
+  "EXPORT": 17,
+  "STRINGS": 104,
+  "BYTES": 512
+ },
+ "nodes_by_type": {
+  "FILE": 3095,
+  "HEADER": 3095,
+  "SECTION": 15609,
+  "IMPORT_DLL": 17455,
+  "EXPORT": 625,
+  "STRINGS": 3095,
+  "BYTES": 3095
+ },
+ "appeared_years": {
+  "2009": 2,
+  "2010": 1,
+  "2011": 8,
+  "2012": 13,
+  "2013": 30,
+  "2014": 58,
+  "2015": 158,
+  "2016": 487,
+  "2017": 566,
+  "2018": 516,
+  "2019": 602,
+  "2020": 639,
+  "2021": 15
+ }
+}

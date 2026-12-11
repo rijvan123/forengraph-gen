@@ -1,0 +1,33 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+title: "ForenGraph-GEN: Generative Temporal Heterogeneous Graph Intelligence for End-to-End Malware Evidence Reconstruction"
+type: software
+authors:
+  - family-names: Beg
+    given-names: Rijvan
+    email: rijvan.beg@gmail.com
+    affiliation: "Department of Computer Science and Engineering, SRM University-AP, Amaravati-522240, Andhra Pradesh, India"
+repository-code: "https://github.com/rijvan123/forengraph-gen"
+url: "https://github.com/rijvan123/forengraph-gen"
+doi: 10.5281/zenodo.25079281
+license: MIT
+version: 1.0.0
+date-released: "2026-12-11"
+keywords:
+  - digital forensics
+  - anti-forensics
+  - provenance graphs
+  - heterogeneous graph learning
+  - graph diffusion
+  - malware evidence
+preferred-citation:
+  type: article
+  title: "ForenGraph-GEN: Generative Temporal Heterogeneous Graph Intelligence for End-to-End Malware Evidence Reconstruction"
+  authors:
+    - family-names: Beg
+      given-names: Rijvan
+      email: rijvan.beg@gmail.com
+      affiliation: "Department of Computer Science and Engineering, SRM University-AP, Amaravati-522240, Andhra Pradesh, India"
+  journal: "Scientific Reports"
+  notes: "Manuscript submitted to Scientific Reports; update volume, article number and DOI on publication."
+  year: 2026

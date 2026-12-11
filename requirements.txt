@@ -1,0 +1,29 @@
+# Project : ForenGraph-GEN: Generative Temporal Heterogeneous Graph Intelligence for End-to-End Malware Evidence Reconstruction
+# Author  : Rijvan Beg <rijvan.beg@gmail.com>
+# Affil.  : Department of Computer Science and Engineering, SRM University-AP, Amaravati-522240, Andhra Pradesh, India
+# Code    : https://github.com/rijvan123/forengraph-gen
+# Archive : https://doi.org/10.5281/zenodo.25079281
+# Licence : MIT - Copyright (c) 2026 Rijvan Beg
+# Pinned environment (S0 + S4, 9 Dec 2026; used unchanged in S5-S9). Python 3.13.18, CPU only.
+# Reference source for CPU wheels: the PyTorch CPU index below. In the original workspace those wheels redirected to a
+# blocked host, so torch 2.15.0 was installed from PyPI (CUDA build, run on CPU). Results do not depend on the build.
+--extra-index-url https://download.pytorch.org/whl/cpu
+torch==2.15.0
+numpy==2.5.3
+pandas==3.0.5
+scipy==1.18.1
+scikit-learn==1.9.1
+lightgbm==4.7.0
+xgboost==3.4.1
+shap==0.54.1
+matplotlib==3.11.2
+networkx==3.7
+PyYAML==6.0.3
+python-docx==1.2.0
+python-evtx==0.8.1
+cryptography==50.0.1
+sympy==1.14.0
+pyarrow==26.0.1
+pytest>=8
+# PyTorch Geometric / DGL are not needed: the graph layers (heterogeneous attention, R-GCN, TGN-style memory) are written
+# in plain PyTorch. The official MAGIC baseline (S6) needs DGL in a separate environment: requirements-magic.txt.

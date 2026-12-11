@@ -1,0 +1,96 @@
+{
+ "overhead": [
+  {
+   "entries": 10000,
+   "append_s_per_1000": 0.015174099499972726,
+   "verify_s_per_1000": 0.01147973639999691,
+   "bytes_per_entry": 518.0039,
+   "batches": 40,
+   "errors": 0
+  },
+  {
+   "entries": 10000,
+   "append_s_per_1000": 0.01674913669999114,
+   "verify_s_per_1000": 0.010778880099996968,
+   "bytes_per_entry": 518.0096,
+   "batches": 40,
+   "errors": 0
+  },
+  {
+   "entries": 10000,
+   "append_s_per_1000": 0.014166162300034557,
+   "verify_s_per_1000": 0.010546912200015867,
+   "bytes_per_entry": 518.0056,
+   "batches": 40,
+   "errors": 0
+  },
+  {
+   "entries": 10000,
+   "append_s_per_1000": 0.014366292099975909,
+   "verify_s_per_1000": 0.010444950500004779,
+   "bytes_per_entry": 518.0068,
+   "batches": 40,
+   "errors": 0
+  },
+  {
+   "entries": 10000,
+   "append_s_per_1000": 0.01415754360000392,
+   "verify_s_per_1000": 0.010051235699984317,
+   "bytes_per_entry": 518.0055,
+   "batches": 40,
+   "errors": 0
+  }
+ ],
+ "attacks": {
+  "field_change": {
+   "trials": 500,
+   "detected": 500,
+   "rate": 1.0
+  },
+  "delete_entry": {
+   "trials": 500,
+   "detected": 500,
+   "rate": 1.0
+  },
+  "swap_entries": {
+   "trials": 500,
+   "detected": 500,
+   "rate": 1.0
+  },
+  "relabel_inferred_as_observed": {
+   "trials": 500,
+   "detected": 500,
+   "rate": 1.0
+  },
+  "relabel_and_rechain": {
+   "trials": 500,
+   "detected": 500,
+   "rate": 1.0
+  },
+  "truncate_tail": {
+   "trials": 500,
+   "detected": 497,
+   "rate": 0.994
+  },
+  "forged_root": {
+   "trials": 500,
+   "detected": 500,
+   "rate": 1.0
+  }
+ },
+ "summary": {
+  "append_s_per_1000": [
+   0.014922646839995649,
+   0.0009865572535503768
+  ],
+  "verify_s_per_1000": [
+   0.010660342979999769,
+   0.00047238305778378876
+  ],
+  "bytes_per_entry": [
+   518.00628,
+   0.001898841752212189
+  ]
+ },
+ "note": "truncation of whole sealed batches is detected only against an externally recorded entry count or last root (the count check here)"
+}

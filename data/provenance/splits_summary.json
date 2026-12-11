@@ -1,0 +1,97 @@
+{
+ "e1_d1": {
+  "train": {
+   "incidents": 494,
+   "evidence_destroying": 15
+  },
+  "val": {
+   "incidents": 64,
+   "evidence_destroying": 3
+  },
+  "cal": {
+   "incidents": 115,
+   "evidence_destroying": 8
+  },
+  "test": {
+   "incidents": 164,
+   "evidence_destroying": 10
+  },
+  "excluded": {
+   "incidents": 11,
+   "evidence_destroying": 0
+  }
+ },
+ "e1_groups_with_more_than_one_incident": 12,
+ "e1_first_event_years": {
+  "2019": 1,
+  "2020": 67,
+  "2021": 156,
+  "2022": 190,
+  "2023": 144,
+  "2024": 115,
+  "2025": 93,
+  "2026": 71
+ },
+ "e1_descriptor_vs_event_year_disagree": 241,
+ "e2": {
+  "train": {
+   "benign": 6766,
+   "malicious": 6567
+  },
+  "cal": {
+   "benign": 1678,
+   "malicious": 1629
+  },
+  "test": {
+   "benign": 20783,
+   "malicious": 20173
+  }
+ },
+ "e2_malicious_fraction_by_split": {
+  "train": 0.23148507173322994,
+  "cal": 0.05742183369170573,
+  "test": 0.7110930945750643
+ },
+ "e3": {
+  "train": 1323,
+  "cal": 516,
+  "test": 1256
+ },
+ "e3_open_set_samples": 1208,
+ "e3_open_set_test": 943,
+ "e3_families_train": 264,
+ "base_rate_e2": {
+  "0.01": {
+   "n_pos": 210,
+   "n_neg": 20783,
+   "replace": false
+  },
+  "0.05": {
+   "n_pos": 1094,
+   "n_neg": 20783,
+   "replace": false
+  },
+  "0.1": {
+   "n_pos": 2309,
+   "n_neg": 20783,
+   "replace": false
+  }
+ },
+ "base_rate_e1": {
+  "0.01": {
+   "n_pos": 2,
+   "n_neg": 154,
+   "replace": false
+  },
+  "0.05": {
+   "n_pos": 8,
+   "n_neg": 154,
+   "replace": false
+  },
+  "0.1": {
+   "n_pos": 17,
+   "n_neg": 154,
+   "replace": true
+  }
+ }
+}

@@ -1,0 +1,3285 @@
+{
+"D1_0223": {
+"families": [
+"clear"
+],
+"markers": [
+{
+"t": 1602234656.367341,
+"kind": "clear",
+"channel": "System",
+"src": "Sysmon:1:cmd"
+},
+{
+"t": 1602234656.379954,
+"kind": "clear",
+"channel": "System",
+"src": "Sysmon:1:cmd"
+},
+{
+"t": 1602234656.426072,
+"kind": "clear",
+"channel": null,
+"src": "Sysmon:1:cmd"
+}
+],
+"n_markers": 3,
+"events": 6226,
+"grade": "A"
+},
+"D1_0224": {
+"families": [
+"clear"
+],
+"markers": [],
+"n_markers": 0,
+"events": 1,
+"grade": "D"
+},
+"D1_0225": {
+"families": [
+"clear"
+],
+"markers": [
+{
+"t": 1721665554.94238,
+"kind": "clear",
+"channel": "Security",
+"src": "Security:1102"
+},
+{
+"t": 1721666298.385285,
+"kind": "clear",
+"channel": null,
+"src": "System:104"
+}
+],
+"n_markers": 2,
+"events": 2,
+"grade": "C"
+},
+"D1_0226": {
+"families": [
+"clear"
+],
+"markers": [
+{
+"t": 1718640009.387224,
+"kind": "clear",
+"channel": null,
+"src": "Security:4688:cmd"
+},
+{
+"t": 1718640009.387224,
+"kind": "clear",
+"channel": null,
+"src": "Security:4688:cmd"
+},
+{
+"t": 1718640009.392585,
+"kind": "clear",
+"channel": null,
+"src": "Sysmon:1:cmd"
+},
+{
+"t": 1718643609.392585,
+"kind": "clear",
+"channel": null,
+"src": "Sysmon:1:cmd"
+}
+],
+"n_markers": 4,
+"events": 19,
+"grade": "C"
+},
+"D1_0228": {
+"families": [
+"file_del"
+],
+"markers": [
+{
+"t": 1752745810.344326,
+"kind": "file_del",
+"channel": null,
+"src": "Sysmon:23"
+},
+{
+"t": 1752746174.023908,
+"kind": "file_del",
+"channel": null,
+"src": "Sysmon:23"
+}
+],
+"n_markers": 2,
+"events": 2,
+"grade": "C"
+},
+"D1_0229": {
+"families": [
+"file_del"
+],
+"markers": [
+{
+"t": 1752746280.197236,
+"kind": "file_del",
+"channel": null,
+"src": "Sysmon:23"
+}
+],
+"n_markers": 1,
+"events": 1,
+"grade": "C"
+},
+"D1_0231": {
+"families": [
+"file_del"
+],
+"markers": [
+{
+"t": 1752745618.229509,
+"kind": "file_del",
+"channel": null,
+"src": "Sysmon:23"
+},
+{
+"t": 1752745810.338668,
+"kind": "file_del",
+"channel": null,
+"src": "Sysmon:23"
+}
+],
+"n_markers": 2,
+"events": 2,
+"grade": "C"
+},
+"D1_0232": {
+"families": [
+"file_del"
+],
+"markers": [],
+"n_markers": 0,
+"events": 3,
+"grade": "D"
+},
+"D1_0233": {
+"families": [
+"clear",
+"file_del",
+"indicator"
+],
+"markers": [
+{
+"t": 1607511040.098226,
+"kind": "indicator",
+"channel": null,
+"src": "Sysmon:1:cmd"
+},
+{
+"t": 1607511040.104035,
+"kind": "indicator",
+"channel": null,
+"src": "Sysmon:1:cmd"
+},
+{
+"t": 1607511040.109492,
+"kind": "indicator",
+"channel": null,
+"src": "Sysmon:1:cmd"
+}
+],
+"n_markers": 3,
+"events": 6589,
+"grade": "A"
+},
+"D1_0234": {
+"families": [
+"clear",
+"file_del",
+"indicator"
+],
+"markers": [
+{
+"t": 1607432818.096823,
+"kind": "indicator",
+"channel": null,
+"src": "Sysmon:1:cmd"
+},
+{
+"t": 1607432818.109095,
+"kind": "indicator",
+"channel": null,
+"src": "Sysmon:1:cmd"
+}
+],
+"n_markers": 2,
+"events": 6208,
+"grade": "A"
+},
+"D1_0235": {
+"families": [
+"clear",
+"file_del",
+"indicator"
+],
+"markers": [
+{
+"t": 1628690902.385838,
+"kind": "file_del",
+"channel": null,
+"src": "Sysmon:23"
+},
+{
+"t": 1628690902.42245,
+"kind": "file_del",
+"channel": null,
+"src": "Sysmon:23"
+},
+{
+"t": 1628690903.139222,
+"kind": "file_del",
+"channel": null,
+"src": "Sysmon:23"
+},
+{
+"t": 1628690903.176831,
+"kind": "file_del",
+"channel": null,
+"src": "Sysmon:23"
+},
+{
+"t": 1628690903.810087,
+"kind": "file_del",
+"channel": null,
+"src": "Sysmon:23"
+},
+{
+"t": 1628690904.999124,
+"kind": "file_del",
+"channel": null,
+"src": "Sysmon:23"
+},
+{
+"t": 1628690904.99962,
+"kind": "file_del",
+"channel": null,
+"src": "Sysmon:23"
+},
+{
+"t": 1628690905.405923,
+"kind": "file_del",
+"channel": null,
+"src": "Sysmon:23"
+},
+{
+"t": 1628690905.40735,
+"kind": "file_del",
+"channel": null,
+"src": "Sysmon:23"
+},
+{
+"t": 1628690906.702874,
+"kind": "file_del",
+"channel": null,
+"src": "Sysmon:23"
+},
+{
+"t": 1628690906.705801,
+"kind": "file_del",
+"channel": null,
+"src": "Sysmon:23"
+},
+{
+"t": 1628690906.706149,
+"kind": "file_del",
+"channel": null,
+"src": "Sysmon:23"
+},
+{
+"t": 1628690906.708229,
+"kind": "file_del",
+"channel": null,
+"src": "Sysmon:23"
+},
+{
+"t": 1628690906.7167,
+"kind": "file_del",
+"channel": null,
+"src": "Sysmon:23"
+},
+{
+"t": 1628690906.717506,
+"kind": "file_del",
+"channel": null,
+"src": "Sysmon:23"
+},
+{
+"t": 1628690906.7184,
+"kind": "file_del",
+"channel": null,
+"src": "Sysmon:23"
+},
+{
+"t": 1628690906.719692,
+"kind": "file_del",
+"channel": null,
+"src": "Sysmon:23"
+},
+{
+"t": 1628690906.720733,
+"kind": "file_del",
+"channel": null,
+"src": "Sysmon:23"
+},
+{
+"t": 1628690907.101087,
+"kind": "file_del",
+"channel": null,
+"src": "Sysmon:23"
+},
+{
+"t": 1628690907.139104,
+"kind": "file_del",
+"channel": null,
+"src": "Sysmon:23"
+},
+{
+"t": 1628690907.471019,
+"kind": "file_del",
+"channel": null,
+"src": "Sysmon:23"
+},
+{
+"t": 1628690907.471933,
+"kind": "file_del",
+"channel": null,
+"src": "Sysmon:23"
+},
+{
+"t": 1628690907.614133,
+"kind": "file_del",
+"channel": null,
+"src": "Sysmon:23"
+},
+{
+"t": 1628690907.614617,
+"kind": "file_del",
+"channel": null,
+"src": "Sysmon:23"
+},
+{
+"t": 1628690907.92193,
+"kind": "file_del",
+"channel": null,
+"src": "Sysmon:23"
+},
+{
+"t": 1628690908.265432,
+"kind": "file_del",
+"channel": null,
+"src": "Sysmon:23"
+},
+{
+"t": 1628690908.265504,
+"kind": "file_del",
+"channel": null,
+"src": "Sysmon:23"
+},
+{
+"t": 1628690908.267637,
+"kind": "file_del",
+"channel": null,
+"src": "Sysmon:23"
+},
+{
+"t": 1628690908.287651,
+"kind": "file_del",
+"channel": null,
+"src": "Sysmon:23"
+},
+{
+"t": 1628690908.290548,
+"kind": "file_del",
+"channel": null,
+"src": "Sysmon:23"
+},
+{
+"t": 1628690908.296178,
+"kind": "file_del",
+"channel": null,
+"src": "Sysmon:23"
+},
+{
+"t": 1628690908.296749,
+"kind": "file_del",
+"channel": null,
+"src": "Sysmon:23"
+},
+{
+"t": 1628690908.298394,
+"kind": "file_del",
+"channel": null,
+"src": "Sysmon:23"
+},
+{
+"t": 1628690908.306733,
+"kind": "file_del",
+"channel": null,
+"src": "Sysmon:23"
+},
+{
+"t": 1628690908.307467,
+"kind": "file_del",
+"channel": null,
+"src": "Sysmon:23"
+},
+{
+"t": 1628690908.308305,
+"kind": "file_del",
+"channel": null,
+"src": "Sysmon:23"
+},
+{
+"t": 1628690908.30984,
+"kind": "file_del",
+"channel": null,
+"src": "Sysmon:23"
+},
+{
+"t": 1628690908.311912,
+"kind": "file_del",
+"channel": null,
+"src": "Sysmon:23"
+},
+{
+"t": 1628690908.630262,
+"kind": "file_del",
+"channel": null,
+"src": "Sysmon:23"
+},
+{
+"t": 1628690908.668433,
+"kind": "file_del",
+"channel": null,
+"src": "Sysmon:23"
+},
+{
+"t": 1628690909.023589,
+"kind": "file_del",
+"channel": null,
+"src": "Sysmon:23"
+},
+{
+"t": 1628690909.024718,
+"kind": "file_del",
+"channel": null,
+"src": "Sysmon:23"
+},
+{
+"t": 1628690909.190513,
+"kind": "file_del",
+"channel": null,
+"src": "Sysmon:23"
+},
+{
+"t": 1628690909.191025,
+"kind": "file_del",
+"channel": null,
+"src": "Sysmon:23"
+},
+{
+"t": 1628690909.98344,
+"kind": "file_del",
+"channel": null,
+"src": "Sysmon:23"
+},
+{
+"t": 1628690909.987035,
+"kind": "file_del",
+"channel": null,
+"src": "Sysmon:23"
+},
+{
+"t": 1628690909.987724,
+"kind": "file_del",
+"channel": null,
+"src": "Sysmon:23"
+},
+{
+"t": 1628690909.989302,
+"kind": "file_del",
+"channel": null,
+"src": "Sysmon:23"
+},
+{
+"t": 1628690910.001239,
+"kind": "file_del",
+"channel": null,
+"src": "Sysmon:23"
+},
+{
+"t": 1628690910.002201,
+"kind": "file_del",
+"channel": null,
+"src": "Sysmon:23"
+},
+{
+"t": 1628690910.003811,
+"kind": "file_del",
+"channel": null,
+"src": "Sysmon:23"
+},
+{
+"t": 1628690910.005492,
+"kind": "file_del",
+"channel": null,
+"src": "Sysmon:23"
+},
+{
+"t": 1628690910.007354,
+"kind": "file_del",
+"channel": null,
+"src": "Sysmon:23"
+},
+{
+"t": 1628690910.353687,
+"kind": "file_del",
+"channel": null,
+"src": "Sysmon:23"
+},
+{
+"t": 1628690910.392122,
+"kind": "file_del",
+"channel": null,
+"src": "Sysmon:23"
+},
+{
+"t": 1628690910.724645,
+"kind": "file_del",
+"channel": null,
+"src": "Sysmon:23"
+},
+{
+"t": 1628690910.728054,
+"kind": "file_del",
+"channel": null,
+"src": "Sysmon:23"
+},
+{
+"t": 1628690911.026721,
+"kind": "file_del",
+"channel": null,
+"src": "Sysmon:23"
+},
+{
+"t": 1628690911.169736,
+"kind": "file_del",
+"channel": null,
+"src": "Sysmon:23"
+},
+{
+"t": 1628690911.170301,
+"kind": "file_del",
+"channel": null,
+"src": "Sysmon:23"
+},
+{
+"t": 1628690911.32666,
+"kind": "file_del",
+"channel": null,
+"src": "Sysmon:23"
+},
+{
+"t": 1628690911.327279,
+"kind": "file_del",
+"channel": null,
+"src": "Sysmon:23"
+},
+{
+"t": 1628690911.542011,
+"kind": "file_del",
+"channel": null,
+"src": "Sysmon:23"
+},
+{
+"t": 1628690911.58821,
+"kind": "file_del",
+"channel": null,
+"src": "Sysmon:23"
+},
+{
+"t": 1628690911.830824,
+"kind": "file_del",
+"channel": null,
+"src": "Sysmon:23"
+},
+{
+"t": 1628690911.831587,
+"kind": "file_del",
+"channel": null,
+"src": "Sysmon:23"
+},
+{
+"t": 1628690912.043418,
+"kind": "file_del",
+"channel": null,
+"src": "Sysmon:23"
+},
+{
+"t": 1628690912.931623,
+"kind": "file_del",
+"channel": null,
+"src": "Sysmon:23"
+},
+{
+"t": 1628690912.93351,
+"kind": "file_del",
+"channel": null,
+"src": "Sysmon:23"
+},
+{
+"t": 1628690913.766223,
+"kind": "file_del",
+"channel": null,
+"src": "Sysmon:23"
+},
+{
+"t": 1628690914.247919,
+"kind": "file_del",
+"channel": null,
+"src": "Sysmon:23"
+},
+{
+"t": 1628690914.256618,
+"kind": "file_del",
+"channel": null,
+"src": "Sysmon:23"
+},
+{
+"t": 1628690914.641859,
+"kind": "file_del",
+"channel": null,
+"src": "Sysmon:23"
+},
+{
+"t": 1628690917.784931,
+"kind": "file_del",
+"channel": null,
+"src": "Sysmon:23"
+},
+{
+"t": 1628690917.786392,
+"kind": "file_del",
+"channel": null,
+"src": "Sysmon:23"
+},
+{
+"t": 1628690918.133591,
+"kind": "file_del",
+"channel": null,
+"src": "Sysmon:23"
+},
+{
+"t": 1628690919.501211,
+"kind": "file_del",
+"channel": null,
+"src": "Sysmon:23"
+},
+{
+"t": 1628690921.587202,
+"kind": "file_del",
+"channel": null,
+"src": "Sysmon:23"
+},
+{
+"t": 1628690922.518939,
+"kind": "file_del",
+"channel": null,
+"src": "Sysmon:23"
+},
+{
+"t": 1628690922.521765,
+"kind": "file_del",
+"channel": null,
+"src": "Sysmon:23"
+},
+{
+"t": 1628690922.801126,
+"kind": "file_del",
+"channel": null,
+"src": "Sysmon:23"
+},
+{
+"t": 1628690927.965831,
+"kind": "file_del",
+"channel": null,
+"src": "Sysmon:23"
+},
+{
+"t": 1628690930.509826,
+"kind": "file_del",
+"channel": null,
+"src": "Sysmon:23"
+},
+{
+"t": 1628690931.288532,
+"kind": "file_del",
+"channel": null,
+"src": "Sysmon:23"
+},
+{
+"t": 1628690931.807407,
+"kind": "file_del",
+"channel": null,
+"src": "Sysmon:23"
+},
+{
+"t": 1628690931.80838,
+"kind": "file_del",
+"channel": null,
+"src": "Sysmon:23"
+},
+{
+"t": 1628690932.038222,
+"kind": "file_del",
+"channel": null,
+"src": "Sysmon:23"
+},
+{
+"t": 1628690932.925551,
+"kind": "file_del",
+"channel": null,
+"src": "Sysmon:23"
+},
+{
+"t": 1628690933.65547,
+"kind": "file_del",
+"channel": null,
+"src": "Sysmon:23"
+},
+{
+"t": 1628690934.219529,
+"kind": "file_del",
+"channel": null,
+"src": "Sysmon:23"
+},
+{
+"t": 1628690934.89166,
+"kind": "file_del",
+"channel": null,
+"src": "Sysmon:23"
+},
+{
+"t": 1628690937.132643,
+"kind": "file_del",
+"channel": null,
+"src": "Sysmon:23"
+},
+{
+"t": 1628690938.510482,
+"kind": "file_del",
+"channel": null,
+"src": "Sysmon:23"
+},
+{
+"t": 1628690939.072279,
+"kind": "file_del",
+"channel": null,
+"src": "Sysmon:23"
+},
+{
+"t": 1628690940.592279,
+"kind": "file_del",
+"channel": null,
+"src": "Sysmon:23"
+},
+{
+"t": 1628690942.362697,
+"kind": "file_del",
+"channel": null,
+"src": "Sysmon:23"
+},
+{
+"t": 1628690943.019983,
+"kind": "file_del",
+"channel": null,
+"src": "Sysmon:23"
+},
+{
+"t": 1628690945.051128,
+"kind": "file_del",
+"channel": null,
+"src": "Sysmon:23"
+},
+{
+"t": 1628690945.051641,
+"kind": "file_del",
+"channel": null,
+"src": "Sysmon:23"
+},
+{
+"t": 1628690945.308471,
+"kind": "file_del",
+"channel": null,
+"src": "Sysmon:23"
+},
+{
+"t": 1628690945.38769,
+"kind": "file_del",
+"channel": null,
+"src": "Sysmon:23"
+},
+{
+"t": 1628690945.395509,
+"kind": "file_del",
+"channel": null,
+"src": "Sysmon:23"
+},
+{
+"t": 1628690947.330291,
+"kind": "file_del",
+"channel": null,
+"src": "Sysmon:23"
+},
+{
+"t": 1628690948.049813,
+"kind": "file_del",
+"channel": null,
+"src": "Sysmon:23"
+},
+{
+"t": 1628690950.337594,
+"kind": "file_del",
+"channel": null,
+"src": "Sysmon:23"
+},
+{
+"t": 1628690951.02049,
+"kind": "file_del",
+"channel": null,
+"src": "Sysmon:23"
+},
+{
+"t": 1628690952.789532,
+"kind": "file_del",
+"channel": null,
+"src": "Sysmon:23"
+},
+{
+"t": 1628690952.792588,
+"kind": "file_del",
+"channel": null,
+"src": "Sysmon:23"
+},
+{
+"t": 1628690953.100065,
+"kind": "file_del",
+"channel": null,
+"src": "Sysmon:23"
+},
+{
+"t": 1628690955.066357,
+"kind": "file_del",
+"channel": null,
+"src": "Sysmon:23"
+},
+{
+"t": 1628690956.089145,
+"kind": "file_del",
+"channel": null,
+"src": "Sysmon:23"
+},
+{
+"t": 1628690957.117361,
+"kind": "file_del",
+"channel": null,
+"src": "Sysmon:23"
+},
+{
+"t": 1628690957.853381,
+"kind": "file_del",
+"channel": null,
+"src": "Sysmon:23"
+},
+{
+"t": 1628690957.874386,
+"kind": "file_del",
+"channel": null,
+"src": "Sysmon:23"
+},
+{
+"t": 1628690957.875118,
+"kind": "file_del",
+"channel": null,
+"src": "Sysmon:23"
+},
+{
+"t": 1628690958.143294,
+"kind": "file_del",
+"channel": null,
+"src": "Sysmon:23"
+},
+{
+"t": 1628690958.176119,
+"kind": "file_del",
+"channel": null,
+"src": "Sysmon:23"
+},
+{
+"t": 1628690958.728477,
+"kind": "file_del",
+"channel": null,
+"src": "Sysmon:23"
+},
+{
+"t": 1628690959.204256,
+"kind": "file_del",
+"channel": null,
+"src": "Sysmon:23"
+},
+{
+"t": 1628690960.443061,
+"kind": "file_del",
+"channel": null,
+"src": "Sysmon:23"
+},
+{
+"t": 1628690962.342382,
+"kind": "file_del",
+"channel": null,
+"src": "Sysmon:23"
+},
+{
+"t": 1628690963.418599,
+"kind": "file_del",
+"channel": null,
+"src": "Sysmon:23"
+},
+{
+"t": 1628690964.48339,
+"kind": "file_del",
+"channel": null,
+"src": "Sysmon:23"
+},
+{
+"t": 1628690966.555036,
+"kind": "file_del",
+"channel": null,
+"src": "Sysmon:23"
+},
+{
+"t": 1628690967.562358,
+"kind": "file_del",
+"channel": null,
+"src": "Sysmon:23"
+},
+{
+"t": 1628690968.566726,
+"kind": "file_del",
+"channel": null,
+"src": "Sysmon:23"
+},
+{
+"t": 1628690969.633349,
+"kind": "file_del",
+"channel": null,
+"src": "Sysmon:23"
+},
+{
+"t": 1628690970.666771,
+"kind": "file_del",
+"channel": null,
+"src": "Sysmon:23"
+},
+{
+"t": 1628690971.000742,
+"kind": "file_del",
+"channel": null,
+"src": "Sysmon:23"
+},
+{
+"t": 1628690971.00126,
+"kind": "file_del",
+"channel": null,
+"src": "Sysmon:23"
+},
+{
+"t": 1628690971.371934,
+"kind": "file_del",
+"channel": null,
+"src": "Sysmon:23"
+},
+{
+"t": 1628690971.702543,
+"kind": "file_del",
+"channel": null,
+"src": "Sysmon:23"
+},
+{
+"t": 1628690971.950384,
+"kind": "file_del",
+"channel": null,
+"src": "Sysmon:23"
+},
+{
+"t": 1628690972.767123,
+"kind": "file_del",
+"channel": null,
+"src": "Sysmon:23"
+},
+{
+"t": 1628690973.790399,
+"kind": "file_del",
+"channel": null,
+"src": "Sysmon:23"
+},
+{
+"t": 1628690974.841132,
+"kind": "file_del",
+"channel": null,
+"src": "Sysmon:23"
+},
+{
+"t": 1628690976.935525,
+"kind": "file_del",
+"channel": null,
+"src": "Sysmon:23"
+},
+{
+"t": 1628690977.919429,
+"kind": "file_del",
+"channel": null,
+"src": "Sysmon:23"
+},
+{
+"t": 1628690978.941506,
+"kind": "file_del",
+"channel": null,
+"src": "Sysmon:23"
+},
+{
+"t": 1628690979.669623,
+"kind": "file_del",
+"channel": null,
+"src": "Sysmon:23"
+},
+{
+"t": 1628690979.977389,
+"kind": "file_del",
+"channel": null,
+"src": "Sysmon:23"
+},
+{
+"t": 1628690981.007817,
+"kind": "file_del",
+"channel": null,
+"src": "Sysmon:23"
+},
+{
+"t": 1628690982.073663,
+"kind": "file_del",
+"channel": null,
+"src": "Sysmon:23"
+},
+{
+"t": 1628690983.084865,
+"kind": "file_del",
+"channel": null,
+"src": "Sysmon:23"
+},
+{
+"t": 1628690983.940337,
+"kind": "file_del",
+"channel": null,
+"src": "Sysmon:23"
+},
+{
+"t": 1628690983.941008,
+"kind": "file_del",
+"channel": null,
+"src": "Sysmon:23"
+},
+{
+"t": 1628690984.096743,
+"kind": "file_del",
+"channel": null,
+"src": "Sysmon:23"
+},
+{
+"t": 1628690984.280156,
+"kind": "file_del",
+"channel": null,
+"src": "Sysmon:23"
+},
+{
+"t": 1628690984.760451,
+"kind": "file_del",
+"channel": null,
+"src": "Sysmon:23"
+},
+{
+"t": 1628690985.188914,
+"kind": "file_del",
+"channel": null,
+"src": "Sysmon:23"
+},
+{
+"t": 1628690986.215783,
+"kind": "file_del",
+"channel": null,
+"src": "Sysmon:23"
+},
+{
+"t": 1628690987.236168,
+"kind": "file_del",
+"channel": null,
+"src": "Sysmon:23"
+},
+{
+"t": 1628690988.26596,
+"kind": "file_del",
+"channel": null,
+"src": "Sysmon:23"
+},
+{
+"t": 1628690989.343431,
+"kind": "file_del",
+"channel": null,
+"src": "Sysmon:23"
+},
+{
+"t": 1628690990.365909,
+"kind": "file_del",
+"channel": null,
+"src": "Sysmon:23"
+},
+{
+"t": 1628690991.393119,
+"kind": "file_del",
+"channel": null,
+"src": "Sysmon:23"
+},
+{
+"t": 1628690991.62369,
+"kind": "file_del",
+"channel": null,
+"src": "Sysmon:23"
+},
+{
+"t": 1628690992.454299,
+"kind": "file_del",
+"channel": null,
+"src": "Sysmon:23"
+},
+{
+"t": 1628690993.499254,
+"kind": "file_del",
+"channel": null,
+"src": "Sysmon:23"
+},
+{
+"t": 1628690996.808251,
+"kind": "file_del",
+"channel": null,
+"src": "Sysmon:23"
+},
+{
+"t": 1628690996.810913,
+"kind": "file_del",
+"channel": null,
+"src": "Sysmon:23"
+},
+{
+"t": 1628690997.041983,
+"kind": "file_del",
+"channel": null,
+"src": "Sysmon:23"
+},
+{
+"t": 1628691000.040059,
+"kind": "file_del",
+"channel": null,
+"src": "Sysmon:23"
+},
+{
+"t": 1628691000.81629,
+"kind": "file_del",
+"channel": null,
+"src": "Sysmon:23"
+},
+{
+"t": 1628691000.864635,
+"kind": "file_del",
+"channel": null,
+"src": "Sysmon:23"
+},
+{
+"t": 1628691005.17105,
+"kind": "file_del",
+"channel": null,
+"src": "Sysmon:23"
+},
+{
+"t": 1628691005.262169,
+"kind": "file_del",
+"channel": null,
+"src": "Sysmon:23"
+},
+{
+"t": 1628691005.264214,
+"kind": "file_del",
+"channel": null,
+"src": "Sysmon:23"
+},
+{
+"t": 1628691007.126074,
+"kind": "file_del",
+"channel": null,
+"src": "Sysmon:23"
+},
+{
+"t": 1628691007.129358,
+"kind": "file_del",
+"channel": null,
+"src": "Sysmon:23"
+},
+{
+"t": 1628691008.49,
+"kind": "file_del",
+"channel": null,
+"src": "Sysmon:23"
+},
+{
+"t": 1628691009.602244,
+"kind": "file_del",
+"channel": null,
+"src": "Sysmon:23"
+},
+{
+"t": 1628691009.603086,
+"kind": "file_del",
+"channel": null,
+"src": "Sysmon:23"
+},
+{
+"t": 1628691009.897015,
+"kind": "file_del",
+"channel": null,
+"src": "Sysmon:23"
+},
+{
+"t": 1628691011.844605,
+"kind": "file_del",
+"channel": null,
+"src": "Sysmon:23"
+},
+{
+"t": 1628691011.855046,
+"kind": "file_del",
+"channel": null,
+"src": "Sysmon:23"
+},
+{
+"t": 1628691012.188019,
+"kind": "file_del",
+"channel": null,
+"src": "Sysmon:23"
+},
+{
+"t": 1628691017.672733,
+"kind": "file_del",
+"channel": null,
+"src": "Sysmon:23"
+},
+{
+"t": 1628691017.673864,
+"kind": "file_del",
+"channel": null,
+"src": "Sysmon:23"
+},
+{
+"t": 1628691018.498216,
+"kind": "file_del",
+"channel": null,
+"src": "Sysmon:23"
+},
+{
+"t": 1628691019.342264,
+"kind": "file_del",
+"channel": null,
+"src": "Sysmon:23"
+},
+{
+"t": 1628691020.171173,
+"kind": "file_del",
+"channel": null,
+"src": "Sysmon:23"
+},
+{
+"t": 1628691020.984441,
+"kind": "file_del",
+"channel": null,
+"src": "Sysmon:23"
+},
+{
+"t": 1628691021.813963,
+"kind": "file_del",
+"channel": null,
+"src": "Sysmon:23"
+},
+{
+"t": 1628691022.637062,
+"kind": "file_del",
+"channel": null,
+"src": "Sysmon:23"
+},
+{
+"t": 1628691022.638505,
+"kind": "file_del",
+"channel": null,
+"src": "Sysmon:23"
+},
+{
+"t": 1628691022.70794,
+"kind": "file_del",
+"channel": null,
+"src": "Sysmon:23"
+},
+{
+"t": 1628691022.915028,
+"kind": "file_del",
+"channel": null,
+"src": "Sysmon:23"
+},
+{
+"t": 1628691023.518164,
+"kind": "file_del",
+"channel": null,
+"src": "Sysmon:23"
+},
+{
+"t": 1628691024.348019,
+"kind": "file_del",
+"channel": null,
+"src": "Sysmon:23"
+},
+{
+"t": 1628691025.223439,
+"kind": "file_del",
+"channel": null,
+"src": "Sysmon:23"
+},
+{
+"t": 1628691026.052121,
+"kind": "file_del",
+"channel": null,
+"src": "Sysmon:23"
+},
+{
+"t": 1628691026.881207,
+"kind": "file_del",
+"channel": null,
+"src": "Sysmon:23"
+},
+{
+"t": 1628691027.728339,
+"kind": "file_del",
+"channel": null,
+"src": "Sysmon:23"
+},
+{
+"t": 1628691029.44571,
+"kind": "file_del",
+"channel": null,
+"src": "Sysmon:23"
+},
+{
+"t": 1628691030.322203,
+"kind": "file_del",
+"channel": null,
+"src": "Sysmon:23"
+},
+{
+"t": 1628691031.187151,
+"kind": "file_del",
+"channel": null,
+"src": "Sysmon:23"
+},
+{
+"t": 1628691031.192169,
+"kind": "file_del",
+"channel": null,
+"src": "Sysmon:23"
+},
+{
+"t": 1628691032.098674,
+"kind": "file_del",
+"channel": null,
+"src": "Sysmon:23"
+},
+{
+"t": 1628691032.97048,
+"kind": "file_del",
+"channel": null,
+"src": "Sysmon:23"
+}
+],
+"n_markers": 6790,
+"events": 34404,
+"grade": "C"
+},
+"D1_0237": {
+"families": [
+"clear",
+"file_del",
+"indicator"
+],
+"markers": [
+{
+"t": 1700728940.72461,
+"kind": "file_del",
+"channel": null,
+"src": "Sysmon:1:cmd"
+}
+],
+"n_markers": 1,
+"events": 1,
+"grade": "C"
+},
+"D1_0612": {
+"families": [
+"disable_log",
+"disable_tool"
+],
+"markers": [
+{
+"t": 1604664096.024041,
+"kind": "disable_log",
+"channel": "Sysmon",
+"src": "Sysmon:16"
+},
+{
+"t": 1604664096.124623,
+"kind": "disable_log",
+"channel": "Sysmon",
+"src": "Sysmon:4"
+},
+{
+"t": 1604664156.026935,
+"kind": "disable_log",
+"channel": "Sysmon",
+"src": "Sysmon:4"
+},
+{
+"t": 1604664290.246878,
+"kind": "disable_tool",
+"channel": null,
+"src": "Sysmon:1:cmd"
+},
+{
+"t": 1614706475.428415,
+"kind": "disable_tool",
+"channel": null,
+"src": "Sysmon:1:cmd"
+},
+{
+"t": 1614706475.440252,
+"kind": "disable_tool",
+"channel": null,
+"src": "Sysmon:1:cmd"
+},
+{
+"t": 1614706475.460106,
+"kind": "disable_tool",
+"channel": null,
+"src": "Sysmon:1:cmd"
+},
+{
+"t": 1614706475.472107,
+"kind": "disable_tool",
+"channel": null,
+"src": "Sysmon:1:cmd"
+},
+{
+"t": 1614706475.488898,
+"kind": "disable_tool",
+"channel": null,
+"src": "Sysmon:1:cmd"
+},
+{
+"t": 1614706475.499877,
+"kind": "disable_tool",
+"channel": null,
+"src": "Sysmon:1:cmd"
+},
+{
+"t": 1614706475.52098,
+"kind": "disable_tool",
+"channel": null,
+"src": "Sysmon:1:cmd"
+},
+{
+"t": 1614706475.532539,
+"kind": "disable_tool",
+"channel": null,
+"src": "Sysmon:1:cmd"
+},
+{
+"t": 1614706475.552278,
+"kind": "disable_tool",
+"channel": null,
+"src": "Sysmon:1:cmd"
+},
+{
+"t": 1614706475.56358,
+"kind": "disable_tool",
+"channel": null,
+"src": "Sysmon:1:cmd"
+},
+{
+"t": 1614706475.583099,
+"kind": "disable_tool",
+"channel": null,
+"src": "Sysmon:1:cmd"
+},
+{
+"t": 1614706475.594302,
+"kind": "disable_tool",
+"channel": null,
+"src": "Sysmon:1:cmd"
+}
+],
+"n_markers": 16,
+"events": 10660,
+"grade": "B"
+},
+"D1_0615": {
+"families": [
+"disable_log",
+"disable_tool"
+],
+"markers": [
+{
+"t": 1637835135.841138,
+"kind": "disable_tool",
+"channel": null,
+"src": "Sysmon:1:cmd"
+},
+{
+"t": 1637835137.178419,
+"kind": "disable_tool",
+"channel": null,
+"src": "Sysmon:1:cmd"
+},
+{
+"t": 1637835138.286675,
+"kind": "disable_tool",
+"channel": null,
+"src": "Sysmon:1:cmd"
+}
+],
+"n_markers": 3,
+"events": 7111,
+"grade": "A"
+},
+"D1_0616": {
+"families": [
+"disable_log",
+"disable_tool"
+],
+"markers": [
+{
+"t": 1654596871.257787,
+"kind": "disable_log",
+"channel": "Sysmon",
+"src": "Sysmon:16"
+},
+{
+"t": 1654596877.343626,
+"kind": "disable_tool",
+"channel": null,
+"src": "Sysmon:1:cmd"
+},
+{
+"t": 1654596877.434635,
+"kind": "disable_tool",
+"channel": null,
+"src": "Sysmon:1:cmd"
+},
+{
+"t": 1654596877.46501,
+"kind": "disable_tool",
+"channel": null,
+"src": "Sysmon:1:cmd"
+}
+],
+"n_markers": 4,
+"events": 1895,
+"grade": "A"
+},
+"D1_0617": {
+"families": [
+"disable_log",
+"disable_tool"
+],
+"markers": [],
+"n_markers": 0,
+"events": 40,
+"grade": "D"
+},
+"D1_0618": {
+"families": [
+"disable_log",
+"disable_tool"
+],
+"markers": [],
+"n_markers": 0,
+"events": 5,
+"grade": "D"
+},
+"D1_0619": {
+"families": [
+"disable_log",
+"disable_tool"
+],
+"markers": [
+{
+"t": 1654592663.883221,
+"kind": "disable_tool",
+"channel": null,
+"src": "Sysmon:1:cmd"
+},
+{
+"t": 1654592815.430031,
+"kind": "disable_log",
+"channel": "Sysmon",
+"src": "Sysmon:16"
+},
+{
+"t": 1654592820.177923,
+"kind": "disable_tool",
+"channel": null,
+"src": "Sysmon:1:cmd"
+}
+],
+"n_markers": 3,
+"events": 1920,
+"grade": "A"
+},
+"D1_0620": {
+"families": [
+"disable_log",
+"disable_tool"
+],
+"markers": [
+{
+"t": 1667433773.722907,
+"kind": "disable_log",
+"channel": "Security",
+"src": "Security:4719"
+}
+],
+"n_markers": 1,
+"events": 1,
+"grade": "C"
+},
+"D1_0621": {
+"families": [
+"disable_log",
+"disable_tool"
+],
+"markers": [
+{
+"t": 1620208720.000419,
+"kind": "disable_tool",
+"channel": null,
+"src": "Sysmon:1:cmd"
+}
+],
+"n_markers": 1,
+"events": 6664,
+"grade": "A"
+},
+"D1_0622": {
+"families": [
+"disable_log",
+"disable_tool"
+],
+"markers": [
+{
+"t": 1771847119.885618,
+"kind": "disable_tool",
+"channel": null,
+"src": "Sysmon:1:cmd"
+}
+],
+"n_markers": 1,
+"events": 4,
+"grade": "C"
+},
+"D1_0623": {
+"families": [
+"disable_log",
+"disable_tool"
+],
+"markers": [
+{
+"t": 1709533461.605459,
+"kind": "disable_tool",
+"channel": null,
+"src": "PowerShell:4104:cmd"
+}
+],
+"n_markers": 1,
+"events": 1,
+"grade": "C"
+},
+"D1_0624": {
+"families": [
+"disable_log",
+"disable_tool"
+],
+"markers": [
+{
+"t": 1760543936.104691,
+"kind": "disable_tool",
+"channel": null,
+"src": "Sysmon:1:cmd"
+},
+{
+"t": 1760543936.117774,
+"kind": "disable_tool",
+"channel": null,
+"src": "Sysmon:1:cmd"
+},
+{
+"t": 1760543937.390303,
+"kind": "disable_tool",
+"channel": null,
+"src": "Sysmon:1:cmd"
+},
+{
+"t": 1760543938.561152,
+"kind": "disable_tool",
+"channel": null,
+"src": "Sysmon:1:cmd"
+},
+{
+"t": 1760544145.097405,
+"kind": "disable_tool",
+"channel": null,
+"src": "Sysmon:1:cmd"
+},
+{
+"t": 1760544145.110475,
+"kind": "disable_tool",
+"channel": null,
+"src": "Sysmon:1:cmd"
+},
+{
+"t": 1760544219.264306,
+"kind": "disable_tool",
+"channel": null,
+"src": "Sysmon:1:cmd"
+},
+{
+"t": 1760544219.275687,
+"kind": "disable_tool",
+"channel": null,
+"src": "Sysmon:1:cmd"
+},
+{
+"t": 1760544227.399047,
+"kind": "disable_tool",
+"channel": null,
+"src": "Sysmon:1:cmd"
+},
+{
+"t": 1760544227.411186,
+"kind": "disable_tool",
+"channel": null,
+"src": "Sysmon:1:cmd"
+}
+],
+"n_markers": 10,
+"events": 18,
+"grade": "C"
+},
+"D1_0626": {
+"families": [
+"disable_log",
+"disable_tool"
+],
+"markers": [
+{
+"t": 1622547038.701644,
+"kind": "disable_tool",
+"channel": null,
+"src": "Sysmon:1:cmd"
+},
+{
+"t": 1622547039.169501,
+"kind": "disable_tool",
+"channel": null,
+"src": "Sysmon:1:cmd"
+},
+{
+"t": 1622547039.356341,
+"kind": "disable_tool",
+"channel": null,
+"src": "Sysmon:1:cmd"
+},
+{
+"t": 1622547039.789782,
+"kind": "disable_tool",
+"channel": null,
+"src": "Sysmon:1:cmd"
+},
+{
+"t": 1622547039.926913,
+"kind": "disable_tool",
+"channel": null,
+"src": "Sysmon:1:cmd"
+},
+{
+"t": 1622547040.652287,
+"kind": "disable_tool",
+"channel": null,
+"src": "Sysmon:1:cmd"
+},
+{
+"t": 1622547040.725923,
+"kind": "disable_tool",
+"channel": null,
+"src": "Sysmon:1:cmd"
+},
+{
+"t": 1622547040.902145,
+"kind": "disable_tool",
+"channel": null,
+"src": "Sysmon:1:cmd"
+},
+{
+"t": 1622547041.038614,
+"kind": "disable_tool",
+"channel": null,
+"src": "Sysmon:1:cmd"
+},
+{
+"t": 1622547041.151096,
+"kind": "disable_tool",
+"channel": null,
+"src": "Sysmon:1:cmd"
+},
+{
+"t": 1622547041.251667,
+"kind": "disable_tool",
+"channel": null,
+"src": "Sysmon:1:cmd"
+},
+{
+"t": 1622547041.284361,
+"kind": "disable_tool",
+"channel": null,
+"src": "Sysmon:1:cmd"
+},
+{
+"t": 1622547041.454058,
+"kind": "disable_tool",
+"channel": null,
+"src": "Sysmon:1:cmd"
+},
+{
+"t": 1622547041.524619,
+"kind": "disable_tool",
+"channel": null,
+"src": "Sysmon:1:cmd"
+},
+{
+"t": 1622547041.665542,
+"kind": "disable_tool",
+"channel": null,
+"src": "Sysmon:1:cmd"
+},
+{
+"t": 1622547041.782445,
+"kind": "disable_tool",
+"channel": null,
+"src": "Sysmon:1:cmd"
+},
+{
+"t": 1622547041.915049,
+"kind": "disable_tool",
+"channel": null,
+"src": "Sysmon:1:cmd"
+},
+{
+"t": 1622547042.130328,
+"kind": "disable_tool",
+"channel": null,
+"src": "Sysmon:1:cmd"
+},
+{
+"t": 1622547042.149766,
+"kind": "disable_tool",
+"channel": null,
+"src": "Sysmon:1:cmd"
+},
+{
+"t": 1622547042.456556,
+"kind": "disable_tool",
+"channel": null,
+"src": "Sysmon:1:cmd"
+},
+{
+"t": 1622547042.475881,
+"kind": "disable_tool",
+"channel": null,
+"src": "Sysmon:1:cmd"
+},
+{
+"t": 1622547042.704344,
+"kind": "disable_tool",
+"channel": null,
+"src": "Sysmon:1:cmd"
+},
+{
+"t": 1622547042.76087,
+"kind": "disable_tool",
+"channel": null,
+"src": "Sysmon:1:cmd"
+},
+{
+"t": 1622547042.998383,
+"kind": "disable_tool",
+"channel": null,
+"src": "Sysmon:1:cmd"
+},
+{
+"t": 1622547043.068325,
+"kind": "disable_tool",
+"channel": null,
+"src": "Sysmon:1:cmd"
+},
+{
+"t": 1622547043.270238,
+"kind": "disable_tool",
+"channel": null,
+"src": "Sysmon:1:cmd"
+},
+{
+"t": 1622547043.288335,
+"kind": "disable_tool",
+"channel": null,
+"src": "Sysmon:1:cmd"
+},
+{
+"t": 1622547043.55414,
+"kind": "disable_tool",
+"channel": null,
+"src": "Sysmon:1:cmd"
+},
+{
+"t": 1622547043.738784,
+"kind": "disable_tool",
+"channel": null,
+"src": "Sysmon:1:cmd"
+},
+{
+"t": 1622547043.75361,
+"kind": "disable_tool",
+"channel": null,
+"src": "Sysmon:1:cmd"
+},
+{
+"t": 1622547043.941691,
+"kind": "disable_tool",
+"channel": null,
+"src": "Sysmon:1:cmd"
+},
+{
+"t": 1622547043.981307,
+"kind": "disable_tool",
+"channel": null,
+"src": "Sysmon:1:cmd"
+},
+{
+"t": 1622547044.199565,
+"kind": "disable_tool",
+"channel": null,
+"src": "Sysmon:1:cmd"
+},
+{
+"t": 1622547044.312805,
+"kind": "disable_tool",
+"channel": null,
+"src": "Sysmon:1:cmd"
+},
+{
+"t": 1622547044.583303,
+"kind": "disable_tool",
+"channel": null,
+"src": "Sysmon:1:cmd"
+},
+{
+"t": 1622547044.748525,
+"kind": "disable_tool",
+"channel": null,
+"src": "Sysmon:1:cmd"
+},
+{
+"t": 1622547044.847786,
+"kind": "disable_tool",
+"channel": null,
+"src": "Sysmon:1:cmd"
+},
+{
+"t": 1622547045.104253,
+"kind": "disable_tool",
+"channel": null,
+"src": "Sysmon:1:cmd"
+},
+{
+"t": 1622547045.127282,
+"kind": "disable_tool",
+"channel": null,
+"src": "Sysmon:1:cmd"
+},
+{
+"t": 1622547045.2664,
+"kind": "disable_tool",
+"channel": null,
+"src": "Sysmon:1:cmd"
+},
+{
+"t": 1622547045.353943,
+"kind": "disable_tool",
+"channel": null,
+"src": "Sysmon:1:cmd"
+},
+{
+"t": 1622547045.651186,
+"kind": "disable_tool",
+"channel": null,
+"src": "Sysmon:1:cmd"
+},
+{
+"t": 1622547045.926416,
+"kind": "disable_tool",
+"channel": null,
+"src": "Sysmon:1:cmd"
+},
+{
+"t": 1622547046.023416,
+"kind": "disable_tool",
+"channel": null,
+"src": "Sysmon:1:cmd"
+},
+{
+"t": 1622547046.197135,
+"kind": "disable_tool",
+"channel": null,
+"src": "Sysmon:1:cmd"
+},
+{
+"t": 1622547046.271917,
+"kind": "disable_tool",
+"channel": null,
+"src": "Sysmon:1:cmd"
+},
+{
+"t": 1622547046.440337,
+"kind": "disable_tool",
+"channel": null,
+"src": "Sysmon:1:cmd"
+},
+{
+"t": 1622547046.731918,
+"kind": "disable_tool",
+"channel": null,
+"src": "Sysmon:1:cmd"
+},
+{
+"t": 1622547046.909337,
+"kind": "disable_tool",
+"channel": null,
+"src": "Sysmon:1:cmd"
+},
+{
+"t": 1622547047.043169,
+"kind": "disable_tool",
+"channel": null,
+"src": "Sysmon:1:cmd"
+},
+{
+"t": 1622547047.288384,
+"kind": "disable_tool",
+"channel": null,
+"src": "Sysmon:1:cmd"
+},
+{
+"t": 1622547047.331538,
+"kind": "disable_tool",
+"channel": null,
+"src": "Sysmon:1:cmd"
+},
+{
+"t": 1622547047.540448,
+"kind": "disable_tool",
+"channel": null,
+"src": "Sysmon:1:cmd"
+},
+{
+"t": 1622547047.682584,
+"kind": "disable_tool",
+"channel": null,
+"src": "Sysmon:1:cmd"
+},
+{
+"t": 1622547047.839248,
+"kind": "disable_tool",
+"channel": null,
+"src": "Sysmon:1:cmd"
+},
+{
+"t": 1622547047.973371,
+"kind": "disable_tool",
+"channel": null,
+"src": "Sysmon:1:cmd"
+},
+{
+"t": 1622547048.034776,
+"kind": "disable_tool",
+"channel": null,
+"src": "Sysmon:1:cmd"
+},
+{
+"t": 1622547048.226578,
+"kind": "disable_tool",
+"channel": null,
+"src": "Sysmon:1:cmd"
+},
+{
+"t": 1622547048.396064,
+"kind": "disable_tool",
+"channel": null,
+"src": "Sysmon:1:cmd"
+},
+{
+"t": 1622547048.566319,
+"kind": "disable_tool",
+"channel": null,
+"src": "Sysmon:1:cmd"
+},
+{
+"t": 1622547048.83951,
+"kind": "disable_tool",
+"channel": null,
+"src": "Sysmon:1:cmd"
+},
+{
+"t": 1622547049.090764,
+"kind": "disable_tool",
+"channel": null,
+"src": "Sysmon:1:cmd"
+},
+{
+"t": 1622547049.274858,
+"kind": "disable_tool",
+"channel": null,
+"src": "Sysmon:1:cmd"
+},
+{
+"t": 1622547049.500795,
+"kind": "disable_tool",
+"channel": null,
+"src": "Sysmon:1:cmd"
+},
+{
+"t": 1622547049.785044,
+"kind": "disable_tool",
+"channel": null,
+"src": "Sysmon:1:cmd"
+},
+{
+"t": 1622547050.195591,
+"kind": "disable_tool",
+"channel": null,
+"src": "Sysmon:1:cmd"
+},
+{
+"t": 1622547050.476934,
+"kind": "disable_tool",
+"channel": null,
+"src": "Sysmon:1:cmd"
+},
+{
+"t": 1622547050.742979,
+"kind": "disable_tool",
+"channel": null,
+"src": "Sysmon:1:cmd"
+},
+{
+"t": 1622547051.016421,
+"kind": "disable_tool",
+"channel": null,
+"src": "Sysmon:1:cmd"
+},
+{
+"t": 1622547051.159442,
+"kind": "disable_tool",
+"channel": null,
+"src": "Sysmon:1:cmd"
+},
+{
+"t": 1622547053.040439,
+"kind": "disable_tool",
+"channel": null,
+"src": "Sysmon:1:cmd"
+},
+{
+"t": 1622547053.217132,
+"kind": "disable_tool",
+"channel": null,
+"src": "Sysmon:1:cmd"
+},
+{
+"t": 1622547053.439922,
+"kind": "disable_tool",
+"channel": null,
+"src": "Sysmon:1:cmd"
+},
+{
+"t": 1622547053.612328,
+"kind": "disable_tool",
+"channel": null,
+"src": "Sysmon:1:cmd"
+},
+{
+"t": 1622547053.780095,
+"kind": "disable_tool",
+"channel": null,
+"src": "Sysmon:1:cmd"
+},
+{
+"t": 1622547054.107173,
+"kind": "disable_tool",
+"channel": null,
+"src": "Sysmon:1:cmd"
+},
+{
+"t": 1622547054.28127,
+"kind": "disable_tool",
+"channel": null,
+"src": "Sysmon:1:cmd"
+},
+{
+"t": 1622547054.570301,
+"kind": "disable_tool",
+"channel": null,
+"src": "Sysmon:1:cmd"
+},
+{
+"t": 1622547054.742097,
+"kind": "disable_tool",
+"channel": null,
+"src": "Sysmon:1:cmd"
+},
+{
+"t": 1622547054.905561,
+"kind": "disable_tool",
+"channel": null,
+"src": "Sysmon:1:cmd"
+},
+{
+"t": 1622547055.087717,
+"kind": "disable_tool",
+"channel": null,
+"src": "Sysmon:1:cmd"
+},
+{
+"t": 1622547055.902637,
+"kind": "disable_tool",
+"channel": null,
+"src": "Sysmon:1:cmd"
+},
+{
+"t": 1622547056.43636,
+"kind": "disable_tool",
+"channel": null,
+"src": "Sysmon:1:cmd"
+},
+{
+"t": 1622547056.741379,
+"kind": "disable_tool",
+"channel": null,
+"src": "Sysmon:1:cmd"
+},
+{
+"t": 1622547057.026355,
+"kind": "disable_tool",
+"channel": null,
+"src": "Sysmon:1:cmd"
+},
+{
+"t": 1622547057.280554,
+"kind": "disable_tool",
+"channel": null,
+"src": "Sysmon:1:cmd"
+},
+{
+"t": 1622547057.568375,
+"kind": "disable_tool",
+"channel": null,
+"src": "Sysmon:1:cmd"
+},
+{
+"t": 1622547057.801883,
+"kind": "disable_tool",
+"channel": null,
+"src": "Sysmon:1:cmd"
+},
+{
+"t": 1622547058.017957,
+"kind": "disable_tool",
+"channel": null,
+"src": "Sysmon:1:cmd"
+},
+{
+"t": 1622547058.335751,
+"kind": "disable_tool",
+"channel": null,
+"src": "Sysmon:1:cmd"
+},
+{
+"t": 1622547058.471965,
+"kind": "disable_tool",
+"channel": null,
+"src": "Sysmon:1:cmd"
+},
+{
+"t": 1622547058.61574,
+"kind": "disable_tool",
+"channel": null,
+"src": "Sysmon:1:cmd"
+},
+{
+"t": 1622547058.82323,
+"kind": "disable_tool",
+"channel": null,
+"src": "Sysmon:1:cmd"
+},
+{
+"t": 1622547059.034184,
+"kind": "disable_tool",
+"channel": null,
+"src": "Sysmon:1:cmd"
+},
+{
+"t": 1622547059.2463,
+"kind": "disable_tool",
+"channel": null,
+"src": "Sysmon:1:cmd"
+},
+{
+"t": 1622547059.420689,
+"kind": "disable_tool",
+"channel": null,
+"src": "Sysmon:1:cmd"
+},
+{
+"t": 1622547059.596041,
+"kind": "disable_tool",
+"channel": null,
+"src": "Sysmon:1:cmd"
+},
+{
+"t": 1622547059.870421,
+"kind": "disable_tool",
+"channel": null,
+"src": "Sysmon:1:cmd"
+},
+{
+"t": 1622547060.158763,
+"kind": "disable_tool",
+"channel": null,
+"src": "Sysmon:1:cmd"
+},
+{
+"t": 1622547060.402341,
+"kind": "disable_tool",
+"channel": null,
+"src": "Sysmon:1:cmd"
+},
+{
+"t": 1622547060.590467,
+"kind": "disable_tool",
+"channel": null,
+"src": "Sysmon:1:cmd"
+},
+{
+"t": 1622547060.811096,
+"kind": "disable_tool",
+"channel": null,
+"src": "Sysmon:1:cmd"
+},
+{
+"t": 1622547060.961764,
+"kind": "disable_tool",
+"channel": null,
+"src": "Sysmon:1:cmd"
+},
+{
+"t": 1622547061.224453,
+"kind": "disable_tool",
+"channel": null,
+"src": "Sysmon:1:cmd"
+},
+{
+"t": 1622547061.571432,
+"kind": "disable_tool",
+"channel": null,
+"src": "Sysmon:1:cmd"
+},
+{
+"t": 1622547062.015932,
+"kind": "disable_tool",
+"channel": null,
+"src": "Sysmon:1:cmd"
+},
+{
+"t": 1622547062.445749,
+"kind": "disable_tool",
+"channel": null,
+"src": "Sysmon:1:cmd"
+},
+{
+"t": 1622547062.614364,
+"kind": "disable_tool",
+"channel": null,
+"src": "Sysmon:1:cmd"
+},
+{
+"t": 1622547062.754508,
+"kind": "disable_tool",
+"channel": null,
+"src": "Sysmon:1:cmd"
+},
+{
+"t": 1622547062.883361,
+"kind": "disable_tool",
+"channel": null,
+"src": "Sysmon:1:cmd"
+},
+{
+"t": 1622547077.951383,
+"kind": "disable_tool",
+"channel": null,
+"src": "Sysmon:1:cmd"
+},
+{
+"t": 1622547078.75248,
+"kind": "disable_tool",
+"channel": null,
+"src": "Sysmon:1:cmd"
+},
+{
+"t": 1622547079.193714,
+"kind": "disable_tool",
+"channel": null,
+"src": "Sysmon:1:cmd"
+},
+{
+"t": 1622547079.386067,
+"kind": "disable_tool",
+"channel": null,
+"src": "Sysmon:1:cmd"
+},
+{
+"t": 1622547079.553817,
+"kind": "disable_tool",
+"channel": null,
+"src": "Sysmon:1:cmd"
+},
+{
+"t": 1622547079.69621,
+"kind": "disable_tool",
+"channel": null,
+"src": "Sysmon:1:cmd"
+},
+{
+"t": 1622547079.959652,
+"kind": "disable_tool",
+"channel": null,
+"src": "Sysmon:1:cmd"
+},
+{
+"t": 1622547080.104272,
+"kind": "disable_tool",
+"channel": null,
+"src": "Sysmon:1:cmd"
+},
+{
+"t": 1622547080.422992,
+"kind": "disable_tool",
+"channel": null,
+"src": "Sysmon:1:cmd"
+},
+{
+"t": 1622547080.874176,
+"kind": "disable_tool",
+"channel": null,
+"src": "Sysmon:1:cmd"
+},
+{
+"t": 1622547080.974972,
+"kind": "disable_tool",
+"channel": null,
+"src": "Sysmon:1:cmd"
+},
+{
+"t": 1622547081.127111,
+"kind": "disable_tool",
+"channel": null,
+"src": "Sysmon:1:cmd"
+},
+{
+"t": 1622547081.339552,
+"kind": "disable_tool",
+"channel": null,
+"src": "Sysmon:1:cmd"
+},
+{
+"t": 1622547081.448583,
+"kind": "disable_tool",
+"channel": null,
+"src": "Sysmon:1:cmd"
+},
+{
+"t": 1622547081.619372,
+"kind": "disable_tool",
+"channel": null,
+"src": "Sysmon:1:cmd"
+},
+{
+"t": 1622547081.745261,
+"kind": "disable_tool",
+"channel": null,
+"src": "Sysmon:1:cmd"
+},
+{
+"t": 1622547081.906148,
+"kind": "disable_tool",
+"channel": null,
+"src": "Sysmon:1:cmd"
+},
+{
+"t": 1622547082.063779,
+"kind": "disable_tool",
+"channel": null,
+"src": "Sysmon:1:cmd"
+},
+{
+"t": 1622547082.19748,
+"kind": "disable_tool",
+"channel": null,
+"src": "Sysmon:1:cmd"
+},
+{
+"t": 1622547082.460041,
+"kind": "disable_tool",
+"channel": null,
+"src": "Sysmon:1:cmd"
+},
+{
+"t": 1622547082.548391,
+"kind": "disable_tool",
+"channel": null,
+"src": "Sysmon:1:cmd"
+},
+{
+"t": 1622547082.68757,
+"kind": "disable_tool",
+"channel": null,
+"src": "Sysmon:1:cmd"
+},
+{
+"t": 1622547088.256651,
+"kind": "disable_tool",
+"channel": null,
+"src": "Sysmon:1:cmd"
+},
+{
+"t": 1622547088.670993,
+"kind": "disable_tool",
+"channel": null,
+"src": "Sysmon:1:cmd"
+},
+{
+"t": 1622547088.839706,
+"kind": "disable_tool",
+"channel": null,
+"src": "Sysmon:1:cmd"
+},
+{
+"t": 1622547089.387806,
+"kind": "disable_tool",
+"channel": null,
+"src": "Sysmon:1:cmd"
+},
+{
+"t": 1622547089.803377,
+"kind": "disable_tool",
+"channel": null,
+"src": "Sysmon:1:cmd"
+},
+{
+"t": 1622547090.578785,
+"kind": "disable_tool",
+"channel": null,
+"src": "Sysmon:1:cmd"
+},
+{
+"t": 1622547090.886453,
+"kind": "disable_tool",
+"channel": null,
+"src": "Sysmon:1:cmd"
+},
+{
+"t": 1622547091.168718,
+"kind": "disable_tool",
+"channel": null,
+"src": "Sysmon:1:cmd"
+},
+{
+"t": 1622547091.500738,
+"kind": "disable_tool",
+"channel": null,
+"src": "Sysmon:1:cmd"
+},
+{
+"t": 1622547091.718187,
+"kind": "disable_tool",
+"channel": null,
+"src": "Sysmon:1:cmd"
+},
+{
+"t": 1622547091.8457,
+"kind": "disable_tool",
+"channel": null,
+"src": "Sysmon:1:cmd"
+},
+{
+"t": 1622547092.08525,
+"kind": "disable_tool",
+"channel": null,
+"src": "Sysmon:1:cmd"
+},
+{
+"t": 1622547092.34003,
+"kind": "disable_tool",
+"channel": null,
+"src": "Sysmon:1:cmd"
+},
+{
+"t": 1622547092.346016,
+"kind": "disable_tool",
+"channel": null,
+"src": "Sysmon:1:cmd"
+},
+{
+"t": 1622547092.755013,
+"kind": "disable_tool",
+"channel": null,
+"src": "Sysmon:1:cmd"
+},
+{
+"t": 1622547092.998553,
+"kind": "disable_tool",
+"channel": null,
+"src": "Sysmon:1:cmd"
+},
+{
+"t": 1622547093.006068,
+"kind": "disable_tool",
+"channel": null,
+"src": "Sysmon:1:cmd"
+},
+{
+"t": 1622547093.222402,
+"kind": "disable_tool",
+"channel": null,
+"src": "Sysmon:1:cmd"
+},
+{
+"t": 1622547093.284499,
+"kind": "disable_tool",
+"channel": null,
+"src": "Sysmon:1:cmd"
+},
+{
+"t": 1622547093.495317,
+"kind": "disable_tool",
+"channel": null,
+"src": "Sysmon:1:cmd"
+},
+{
+"t": 1622547093.509843,
+"kind": "disable_tool",
+"channel": null,
+"src": "Sysmon:1:cmd"
+},
+{
+"t": 1622547093.652164,
+"kind": "disable_tool",
+"channel": null,
+"src": "Sysmon:1:cmd"
+},
+{
+"t": 1622547093.703462,
+"kind": "disable_tool",
+"channel": null,
+"src": "Sysmon:1:cmd"
+},
+{
+"t": 1622547093.755859,
+"kind": "disable_tool",
+"channel": null,
+"src": "Sysmon:1:cmd"
+},
+{
+"t": 1622547093.926341,
+"kind": "disable_tool",
+"channel": null,
+"src": "Sysmon:1:cmd"
+},
+{
+"t": 1622547093.993921,
+"kind": "disable_tool",
+"channel": null,
+"src": "Sysmon:1:cmd"
+},
+{
+"t": 1622547094.112229,
+"kind": "disable_tool",
+"channel": null,
+"src": "Sysmon:1:cmd"
+},
+{
+"t": 1622547094.185207,
+"kind": "disable_tool",
+"channel": null,
+"src": "Sysmon:1:cmd"
+},
+{
+"t": 1622547094.261526,
+"kind": "disable_tool",
+"channel": null,
+"src": "Sysmon:1:cmd"
+},
+{
+"t": 1622547094.339696,
+"kind": "disable_tool",
+"channel": null,
+"src": "Sysmon:1:cmd"
+},
+{
+"t": 1622547094.434057,
+"kind": "disable_tool",
+"channel": null,
+"src": "Sysmon:1:cmd"
+},
+{
+"t": 1622547094.53518,
+"kind": "disable_tool",
+"channel": null,
+"src": "Sysmon:1:cmd"
+},
+{
+"t": 1622547094.571006,
+"kind": "disable_tool",
+"channel": null,
+"src": "Sysmon:1:cmd"
+},
+{
+"t": 1622547094.664311,
+"kind": "disable_tool",
+"channel": null,
+"src": "Sysmon:1:cmd"
+},
+{
+"t": 1622547094.799348,
+"kind": "disable_tool",
+"channel": null,
+"src": "Sysmon:1:cmd"
+},
+{
+"t": 1622547094.867362,
+"kind": "disable_tool",
+"channel": null,
+"src": "Sysmon:1:cmd"
+},
+{
+"t": 1622547094.910792,
+"kind": "disable_tool",
+"channel": null,
+"src": "Sysmon:1:cmd"
+},
+{
+"t": 1622547095.009907,
+"kind": "disable_tool",
+"channel": null,
+"src": "Sysmon:1:cmd"
+},
+{
+"t": 1622547095.248555,
+"kind": "disable_tool",
+"channel": null,
+"src": "Sysmon:1:cmd"
+},
+{
+"t": 1622547095.253763,
+"kind": "disable_tool",
+"channel": null,
+"src": "Sysmon:1:cmd"
+},
+{
+"t": 1622547095.418694,
+"kind": "disable_tool",
+"channel": null,
+"src": "Sysmon:1:cmd"
+},
+{
+"t": 1622547095.437784,
+"kind": "disable_tool",
+"channel": null,
+"src": "Sysmon:1:cmd"
+},
+{
+"t": 1622547095.588227,
+"kind": "disable_tool",
+"channel": null,
+"src": "Sysmon:1:cmd"
+},
+{
+"t": 1622547095.661237,
+"kind": "disable_tool",
+"channel": null,
+"src": "Sysmon:1:cmd"
+},
+{
+"t": 1622547095.733762,
+"kind": "disable_tool",
+"channel": null,
+"src": "Sysmon:1:cmd"
+},
+{
+"t": 1622547095.793812,
+"kind": "disable_tool",
+"channel": null,
+"src": "Sysmon:1:cmd"
+},
+{
+"t": 1622547095.90546,
+"kind": "disable_tool",
+"channel": null,
+"src": "Sysmon:1:cmd"
+},
+{
+"t": 1622547095.924583,
+"kind": "disable_tool",
+"channel": null,
+"src": "Sysmon:1:cmd"
+},
+{
+"t": 1622547096.071934,
+"kind": "disable_tool",
+"channel": null,
+"src": "Sysmon:1:cmd"
+},
+{
+"t": 1622547096.114251,
+"kind": "disable_tool",
+"channel": null,
+"src": "Sysmon:1:cmd"
+},
+{
+"t": 1622547096.259296,
+"kind": "disable_tool",
+"channel": null,
+"src": "Sysmon:1:cmd"
+},
+{
+"t": 1622547096.526899,
+"kind": "disable_tool",
+"channel": null,
+"src": "Sysmon:1:cmd"
+},
+{
+"t": 1622547096.822688,
+"kind": "disable_tool",
+"channel": null,
+"src": "Sysmon:1:cmd"
+},
+{
+"t": 1622547097.065072,
+"kind": "disable_tool",
+"channel": null,
+"src": "Sysmon:1:cmd"
+},
+{
+"t": 1622547097.31534,
+"kind": "disable_tool",
+"channel": null,
+"src": "Sysmon:1:cmd"
+},
+{
+"t": 1622547098.060247,
+"kind": "disable_tool",
+"channel": null,
+"src": "Sysmon:1:cmd"
+},
+{
+"t": 1622547098.366783,
+"kind": "disable_tool",
+"channel": null,
+"src": "Sysmon:1:cmd"
+},
+{
+"t": 1622547098.711384,
+"kind": "disable_tool",
+"channel": null,
+"src": "Sysmon:1:cmd"
+},
+{
+"t": 1622547099.021784,
+"kind": "disable_tool",
+"channel": null,
+"src": "Sysmon:1:cmd"
+},
+{
+"t": 1622547099.270658,
+"kind": "disable_tool",
+"channel": null,
+"src": "Sysmon:1:cmd"
+},
+{
+"t": 1622547101.251059,
+"kind": "disable_tool",
+"channel": null,
+"src": "Sysmon:1:cmd"
+},
+{
+"t": 1622547101.693175,
+"kind": "disable_tool",
+"channel": null,
+"src": "Sysmon:1:cmd"
+},
+{
+"t": 1622547102.012956,
+"kind": "disable_tool",
+"channel": null,
+"src": "Sysmon:1:cmd"
+},
+{
+"t": 1622547102.288017,
+"kind": "disable_tool",
+"channel": null,
+"src": "Sysmon:1:cmd"
+},
+{
+"t": 1622547102.691718,
+"kind": "disable_tool",
+"channel": null,
+"src": "Sysmon:1:cmd"
+},
+{
+"t": 1622547102.974442,
+"kind": "disable_tool",
+"channel": null,
+"src": "Sysmon:1:cmd"
+},
+{
+"t": 1622547103.251838,
+"kind": "disable_tool",
+"channel": null,
+"src": "Sysmon:1:cmd"
+},
+{
+"t": 1622547103.529166,
+"kind": "disable_tool",
+"channel": null,
+"src": "Sysmon:1:cmd"
+}
+],
+"n_markers": 2295,
+"events": 2545,
+"grade": "C"
+},
+"D1_0627": {
+"families": [
+"disable_log",
+"disable_tool"
+],
+"markers": [],
+"n_markers": 0,
+"events": 1,
+"grade": "D"
+},
+"D1_0628": {
+"families": [
+"disable_log",
+"disable_tool"
+],
+"markers": [],
+"n_markers": 0,
+"events": 1,
+"grade": "D"
+},
+"D1_0629": {
+"families": [
+"disable_log",
+"disable_tool"
+],
+"markers": [],
+"n_markers": 0,
+"events": 64,
+"grade": "D"
+},
+"D1_0630": {
+"families": [
+"disable_log",
+"disable_tool"
+],
+"markers": [
+{
+"t": 1654111186.30396,
+"kind": "disable_log",
+"channel": "Sysmon",
+"src": "Sysmon:1:cmd"
+},
+{
+"t": 1654111186.327419,
+"kind": "disable_log",
+"channel": "Sysmon",
+"src": "Sysmon:1:cmd"
+}
+],
+"n_markers": 2,
+"events": 2,
+"grade": "C"
+},
+"D1_0631": {
+"families": [
+"disable_log",
+"disable_tool"
+],
+"markers": [
+{
+"t": 1617191991.116995,
+"kind": "disable_log",
+"channel": "Sysmon",
+"src": "Sysmon:16"
+},
+{
+"t": 1617191992.406776,
+"kind": "disable_log",
+"channel": "Sysmon",
+"src": "Sysmon:4"
+},
+{
+"t": 1617192061.420521,
+"kind": "disable_log",
+"channel": "Sysmon",
+"src": "Sysmon:4"
+},
+{
+"t": 1617192278.777549,
+"kind": "disable_tool",
+"channel": null,
+"src": "Sysmon:1:cmd"
+},
+{
+"t": 1617192278.785842,
+"kind": "disable_tool",
+"channel": null,
+"src": "Sysmon:1:cmd"
+},
+{
+"t": 1617192278.794802,
+"kind": "disable_tool",
+"channel": null,
+"src": "Sysmon:1:cmd"
+},
+{
+"t": 1617192278.802959,
+"kind": "disable_tool",
+"channel": null,
+"src": "Sysmon:1:cmd"
+},
+{
+"t": 1617192279.532471,
+"kind": "disable_tool",
+"channel": null,
+"src": "Sysmon:1:cmd"
+}
+],
+"n_markers": 8,
+"events": 12005,
+"grade": "B"
+},
+"D1_0632": {
+"families": [
+"disable_log",
+"disable_tool"
+],
+"markers": [
+{
+"t": 1604664096.024041,
+"kind": "disable_log",
+"channel": "Sysmon",
+"src": "Sysmon:16"
+},
+{
+"t": 1604664096.124623,
+"kind": "disable_log",
+"channel": "Sysmon",
+"src": "Sysmon:4"
+},
+{
+"t": 1604664156.026935,
+"kind": "disable_log",
+"channel": "Sysmon",
+"src": "Sysmon:4"
+},
+{
+"t": 1604664290.246878,
+"kind": "disable_tool",
+"channel": null,
+"src": "Sysmon:1:cmd"
+}
+],
+"n_markers": 4,
+"events": 7340,
+"grade": "B"
+},
+"D1_0633": {
+"families": [
+"disable_log",
+"disable_tool"
+],
+"markers": [],
+"n_markers": 0,
+"events": 55,
+"grade": "D"
+},
+"D1_0634": {
+"families": [
+"disable_log"
+],
+"markers": [
+{
+"t": 1738085557.783343,
+"kind": "disable_log",
+"channel": "Security",
+"src": "Sysmon:1:cmd"
+},
+{
+"t": 1738085557.818578,
+"kind": "disable_log",
+"channel": "Security",
+"src": "Sysmon:1:cmd"
+},
+{
+"t": 1738085557.850091,
+"kind": "disable_log",
+"channel": "Security",
+"src": "Sysmon:1:cmd"
+},
+{
+"t": 1738085557.888264,
+"kind": "disable_log",
+"channel": "Security",
+"src": "Sysmon:1:cmd"
+},
+{
+"t": 1738085557.976413,
+"kind": "disable_log",
+"channel": "Security",
+"src": "Sysmon:1:cmd"
+},
+{
+"t": 1738085562.048195,
+"kind": "disable_log",
+"channel": "Security",
+"src": "Sysmon:1:cmd"
+},
+{
+"t": 1738146996.055669,
+"kind": "disable_log",
+"channel": "Security",
+"src": "Sysmon:1:cmd"
+},
+{
+"t": 1738159229.300259,
+"kind": "disable_log",
+"channel": "Security",
+"src": "Sysmon:1:cmd"
+}
+],
+"n_markers": 8,
+"events": 17,
+"grade": "C"
+},
+"D1_0635": {
+"families": [
+"disable_log"
+],
+"markers": [],
+"n_markers": 0,
+"events": 9,
+"grade": "D"
+},
+"D1_0647": {
+"families": [
+"disable_log",
+"disable_tool"
+],
+"markers": [
+{
+"t": 1689690232.779974,
+"kind": "disable_tool",
+"channel": null,
+"src": "PowerShell:4104:cmd"
+},
+{
+"t": 1689690232.779974,
+"kind": "disable_tool",
+"channel": null,
+"src": "PowerShell:4104:cmd"
+}
+],
+"n_markers": 2,
+"events": 7,
+"grade": "C"
+},
+"D1_0727": {
+"families": [
+"disable_log",
+"disable_tool"
+],
+"markers": [],
+"n_markers": 0,
+"events": 1,
+"grade": "D"
+},
+"D1_0728": {
+"families": [
+"disable_log",
+"disable_tool"
+],
+"markers": [],
+"n_markers": 0,
+"events": 1,
+"grade": "D"
+}
+}

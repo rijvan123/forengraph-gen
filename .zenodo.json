@@ -1,0 +1,32 @@
+{
+  "title": "ForenGraph-GEN: Generative Temporal Heterogeneous Graph Intelligence for End-to-End Malware Evidence Reconstruction",
+  "upload_type": "software",
+  "version": "v1.0.0",
+  "access_right": "open",
+  "license": "MIT",
+  "creators": [
+    {
+      "name": "Beg, Rijvan",
+      "affiliation": "Department of Computer Science and Engineering, SRM University-AP, Amaravati-522240, Andhra Pradesh, India"
+    }
+  ],
+  "description": "Code, configuration, evidence-graph schema, mask specifications, diagram sources and data-provenance manifest accompanying the manuscript submitted to Scientific Reports. Contact: rijvan.beg@gmail.com",
+  "keywords": [
+    "digital forensics",
+    "anti-forensics",
+    "provenance graphs",
+    "heterogeneous graph learning",
+    "graph diffusion",
+    "malware evidence"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://github.com/rijvan123/forengraph-gen",
+      "relation": "isSupplementTo",
+      "scheme": "url"
+    }
+  ],
+  "notes": "Cite as: Beg, R. ForenGraph-GEN: Generative Temporal Heterogeneous Graph Intelligence for End-to-End Malware Evidence Reconstruction (v1.0.0). Zenodo (2026). https://doi.org/10.5281/zenodo.25079281",
+  "publication_date": "2026-12-11",
+  "doi": "10.5281/zenodo.25079281"
+}

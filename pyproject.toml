@@ -1,0 +1,39 @@
+# Project : ForenGraph-GEN: Generative Temporal Heterogeneous Graph Intelligence for End-to-End Malware Evidence Reconstruction
+# Author  : Rijvan Beg <rijvan.beg@gmail.com>
+# Affil.  : Department of Computer Science and Engineering, SRM University-AP, Amaravati-522240, Andhra Pradesh, India
+# Code    : https://github.com/rijvan123/forengraph-gen
+# Archive : https://doi.org/10.5281/zenodo.25079281
+# Licence : MIT - Copyright (c) 2026 Rijvan Beg
+
+[build-system]
+requires = ["setuptools>=69"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "forengraph-gen"
+version = "1.0.0"
+description = "ForenGraph-GEN: Generative Temporal Heterogeneous Graph Intelligence for End-to-End Malware Evidence Reconstruction"
+readme = "README.md"
+license = "MIT"
+license-files = ["LICENSE", "NOTICE.md"]
+requires-python = ">=3.11"
+authors = [{ name = "Rijvan Beg", email = "rijvan.beg@gmail.com" }]
+maintainers = [{ name = "Rijvan Beg", email = "rijvan.beg@gmail.com" }]
+keywords = ["digital forensics", "anti-forensics", "provenance graphs", "heterogeneous graph learning", "graph diffusion", "malware evidence"]
+classifiers = ["Programming Language :: Python :: 3", "Operating System :: OS Independent", "Topic :: Security", "Topic :: Scientific/Engineering :: Artificial Intelligence"]
+dependencies = ["torch==2.15.0", "numpy==2.5.3", "pandas==3.0.5", "scipy==1.18.1", "scikit-learn==1.9.1", "lightgbm==4.7.0",
+                "xgboost==3.4.1", "matplotlib==3.11.2", "PyYAML==6.0.3", "python-evtx==0.8.1", "cryptography==50.0.1"]
+
+[project.optional-dependencies]
+analysis = ["shap==0.54.1", "sympy==1.14.0", "pyarrow==26.0.1", "networkx==3.7", "python-docx==1.2.0"]
+test = ["pytest>=8"]
+
+[project.urls]
+Homepage = "https://github.com/rijvan123/forengraph-gen"
+Archive = "https://doi.org/10.5281/zenodo.25079281"
+
+[tool.setuptools]
+packages = ["forengraph_gen"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

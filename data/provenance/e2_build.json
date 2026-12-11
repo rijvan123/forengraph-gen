@@ -1,0 +1,37 @@
+{
+ "records_read": 58168,
+ "benign": 29298,
+ "malicious": 28870,
+ "exact_duplicate_rows_dropped": 572,
+ "dropped_benign": 71,
+ "dropped_malicious": 501,
+ "duplicate_groups_with_conflicting_labels": 0,
+ "records_kept": 57596,
+ "unparsed_month_strings": 0,
+ "malware_years": {
+  "2006": 20,
+  "2007": 40,
+  "2008": 160,
+  "2009": 189,
+  "2010": 230,
+  "2011": 2030,
+  "2012": 1957,
+  "2013": 230,
+  "2014": 80,
+  "2015": 20,
+  "2016": 110,
+  "2017": 513,
+  "2018": 2617,
+  "2019": 8179,
+  "2020": 9130,
+  "2021": 2864
+ },
+ "categories_kept": {
+  "Benign": 29227,
+  "Ransomware": 9523,
+  "Spyware": 9797,
+  "Trojan": 9049
+ },
+ "families_kept": 15,
+ "edges_per_graph": 7
+}

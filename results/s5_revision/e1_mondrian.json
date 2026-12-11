@@ -1,0 +1,196 @@
+{
+ "label": "measured",
+ "alpha": 0.1,
+ "seeds": {
+  "20261208": {
+   "shift_cal2024": {
+    "q_edge": 0.995475113122172,
+    "q_absent": 0.1809954751131222,
+    "q_marginal": 0.1809954751131222,
+    "coverage_edge": 1.0,
+    "n_edge": 3561,
+    "p_below_0.90_edge": 1.0,
+    "coverage_absent": 0.9167915533113672,
+    "n_absent": 191507,
+    "coverage_all": 0.9183105378637193,
+    "coverage_edge_by_group": {
+     "MCAR": 1.0,
+     "MAR": 1.0,
+     "MNAR": 1.0,
+     "anti-forensic": 1.0,
+     "benign-loss": 1.0
+    },
+    "mean_set_size": 20.910523509750448,
+    "mean_set_size_marginal": 0.9110002665737076,
+    "share_sets_with_an_edge_state": 1.0,
+    "share_sets_with_an_edge_state_on_absent_slots": 1.0,
+    "empty_sets": 0.0
+   },
+   "within_period": {
+    "coverage_edge": 1.0,
+    "coverage_absent": 0.9149646802269421,
+    "coverage_all": 0.9166985599366736,
+    "mean_set_size": 20.90813074793196,
+    "share_sets_with_an_edge_state": 1.0,
+    "share_sets_with_an_edge_state_on_absent_slots": 1.0,
+    "coverage_edge_min": 1.0
+   }
+  },
+  "20261209": {
+   "shift_cal2024": {
+    "q_edge": 0.995475113122172,
+    "q_absent": 0.1809954751131222,
+    "q_marginal": 0.1809954751131222,
+    "coverage_edge": 1.0,
+    "n_edge": 3561,
+    "p_below_0.90_edge": 1.0,
+    "coverage_absent": 0.9202379025309779,
+    "n_absent": 191507,
+    "coverage_all": 0.9216939733836406,
+    "coverage_edge_by_group": {
+     "MCAR": 1.0,
+     "MAR": 1.0,
+     "MNAR": 1.0,
+     "anti-forensic": 1.0,
+     "benign-loss": 1.0
+    },
+    "mean_set_size": 20.91364549798019,
+    "mean_set_size_marginal": 0.9138403018434598,
+    "share_sets_with_an_edge_state": 1.0,
+    "share_sets_with_an_edge_state_on_absent_slots": 1.0,
+    "empty_sets": 0.0
+   },
+   "within_period": {
+    "coverage_edge": 1.0,
+    "coverage_absent": 0.9212466479684684,
+    "coverage_all": 0.9228280727622703,
+    "mean_set_size": 20.914139334249775,
+    "share_sets_with_an_edge_state": 1.0,
+    "share_sets_with_an_edge_state_on_absent_slots": 1.0,
+    "coverage_edge_min": 1.0
+   }
+  },
+  "20261210": {
+   "shift_cal2024": {
+    "q_edge": 0.995475113122172,
+    "q_absent": 0.1809954751131222,
+    "q_marginal": 0.2714932126696833,
+    "coverage_edge": 1.0,
+    "n_edge": 3561,
+    "p_below_0.90_edge": 1.0,
+    "coverage_absent": 0.879127133734015,
+    "n_absent": 191507,
+    "coverage_all": 0.8813336887649436,
+    "coverage_edge_by_group": {
+     "MCAR": 1.0,
+     "MAR": 1.0,
+     "MNAR": 1.0,
+     "anti-forensic": 1.0,
+     "benign-loss": 1.0
+    },
+    "mean_set_size": 20.872608526257512,
+    "mean_set_size_marginal": 0.9473209342383169,
+    "share_sets_with_an_edge_state": 1.0,
+    "share_sets_with_an_edge_state_on_absent_slots": 1.0,
+    "empty_sets": 0.0
+   },
+   "within_period": {
+    "coverage_edge": 1.0,
+    "coverage_absent": 0.9366411185259833,
+    "coverage_all": 0.9377890410635249,
+    "mean_set_size": 20.930092590522243,
+    "share_sets_with_an_edge_state": 1.0,
+    "share_sets_with_an_edge_state_on_absent_slots": 1.0,
+    "coverage_edge_min": 1.0
+   }
+  },
+  "20261211": {
+   "shift_cal2024": {
+    "q_edge": 0.995475113122172,
+    "q_absent": 0.2714932126696833,
+    "q_marginal": 0.2714932126696833,
+    "coverage_edge": 1.0,
+    "n_edge": 3561,
+    "p_below_0.90_edge": 1.0,
+    "coverage_absent": 0.9503777929788467,
+    "n_absent": 191507,
+    "coverage_all": 0.9512836549305883,
+    "coverage_edge_by_group": {
+     "MCAR": 1.0,
+     "MAR": 1.0,
+     "MNAR": 1.0,
+     "anti-forensic": 1.0,
+     "benign-loss": 1.0
+    },
+    "mean_set_size": 20.945398527692905,
+    "mean_set_size_marginal": 0.9461777431459799,
+    "share_sets_with_an_edge_state": 1.0,
+    "share_sets_with_an_edge_state_on_absent_slots": 1.0,
+    "empty_sets": 0.0
+   },
+   "within_period": {
+    "coverage_edge": 1.0,
+    "coverage_absent": 0.9501433316613657,
+    "coverage_all": 0.9511161357499043,
+    "mean_set_size": 20.945088738788478,
+    "share_sets_with_an_edge_state": 1.0,
+    "share_sets_with_an_edge_state_on_absent_slots": 1.0,
+    "coverage_edge_min": 1.0
+   }
+  },
+  "20261212": {
+   "shift_cal2024": {
+    "q_edge": 0.995475113122172,
+    "q_absent": 0.1809954751131222,
+    "q_marginal": 0.1809954751131222,
+    "coverage_edge": 1.0,
+    "n_edge": 3561,
+    "p_below_0.90_edge": 1.0,
+    "coverage_absent": 0.9086038630441707,
+    "n_absent": 191507,
+    "coverage_all": 0.9102723152951792,
+    "coverage_edge_by_group": {
+     "MCAR": 1.0,
+     "MAR": 1.0,
+     "MNAR": 1.0,
+     "anti-forensic": 1.0,
+     "benign-loss": 1.0
+    },
+    "mean_set_size": 20.90207517378555,
+    "mean_set_size_marginal": 0.9025826891135399,
+    "share_sets_with_an_edge_state": 1.0,
+    "share_sets_with_an_edge_state_on_absent_slots": 1.0,
+    "empty_sets": 0.0
+   },
+   "within_period": {
+    "coverage_edge": 1.0,
+    "coverage_absent": 0.910915433024865,
+    "coverage_all": 0.9127862888096526,
+    "mean_set_size": 20.9039183405744,
+    "share_sets_with_an_edge_state": 1.0,
+    "share_sets_with_an_edge_state_on_absent_slots": 1.0,
+    "coverage_edge_min": 1.0
+   }
+  }
+ },
+ "mean": {
+  "shift": {
+   "coverage_edge": 1.0,
+   "coverage_absent": 0.9150276491198754,
+   "coverage_all": 0.9165788340476142,
+   "mean_set_size": 20.90885024709332,
+   "mean_set_size_marginal": 0.9241843869830009,
+   "share_sets_with_an_edge_state": 1.0,
+   "share_sets_with_an_edge_state_on_absent_slots": 1.0
+  },
+  "within_period": {
+   "coverage_edge": 1.0,
+   "coverage_absent": 0.9267822422815248,
+   "coverage_all": 0.928243619664405,
+   "mean_set_size": 20.92027395041337,
+   "share_sets_with_an_edge_state": 1.0,
+   "share_sets_with_an_edge_state_on_absent_slots": 1.0,
+   "coverage_edge_min": 1.0
+  }
+ }
+}

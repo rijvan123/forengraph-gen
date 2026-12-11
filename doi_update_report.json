@@ -1,0 +1,642 @@
+{
+ "doi": "10.5281/zenodo.25079281",
+ "date": "2026-12-11",
+ "route": "A",
+ "changes": [
+  {
+   "file": ".zenodo.json",
+   "field": "DOI token",
+   "count": 1
+  },
+  {
+   "file": "requirements.txt",
+   "field": "DOI token",
+   "count": 1
+  },
+  {
+   "file": "CITATION.cff",
+   "field": "DOI token",
+   "count": 1
+  },
+  {
+   "file": "README.md",
+   "field": "DOI token",
+   "count": 3
+  },
+  {
+   "file": "requirements-magic.txt",
+   "field": "DOI token",
+   "count": 5
+  },
+  {
+   "file": ".gitignore",
+   "field": "DOI token",
+   "count": 1
+  },
+  {
+   "file": "pyproject.toml",
+   "field": "DOI token",
+   "count": 2
+  },
+  {
+   "file": "CITATION.bib",
+   "field": "DOI token",
+   "count": 2
+  },
+  {
+   "file": "math/sympy_checks.py",
+   "field": "DOI token",
+   "count": 1
+  },
+  {
+   "file": "math/analytic_bounds.py",
+   "field": "DOI token",
+   "count": 1
+  },
+  {
+   "file": "figures/supplementary/figS_s4_harness.py",
+   "field": "DOI token",
+   "count": 1
+  },
+  {
+   "file": "figures/diagrams/fig4_architecture.py",
+   "field": "DOI token",
+   "count": 1
+  },
+  {
+   "file": "figures/diagrams/fgdraw.py",
+   "field": "DOI token",
+   "count": 1
+  },
+  {
+   "file": "figures/diagrams/fig5_internal_working.py",
+   "field": "DOI token",
+   "count": 1
+  },
+  {
+   "file": "figures/diagrams/fig1_conceptual.py",
+   "field": "DOI token",
+   "count": 1
+  },
+  {
+   "file": "figures/diagrams/make_figures.sh",
+   "field": "DOI token",
+   "count": 1
+  },
+  {
+   "file": "figures/diagrams/fig2_threat_model.py",
+   "field": "DOI token",
+   "count": 1
+  },
+  {
+   "file": "figures/diagrams/fig3_taxonomy.py",
+   "field": "DOI token",
+   "count": 1
+  },
+  {
+   "file": "figures/diagrams/fig6_process_flow.py",
+   "field": "DOI token",
+   "count": 1
+  },
+  {
+   "file": "scripts/s5_plan.py",
+   "field": "DOI token",
+   "count": 1
+  },
+  {
+   "file": "scripts/replay_sizes.py",
+   "field": "DOI token",
+   "count": 1
+  },
+  {
+   "file": "scripts/build_attack_crosswalk.py",
+   "field": "DOI token",
+   "count": 1
+  },
+  {
+   "file": "scripts/fetch_d1_all.sh",
+   "field": "DOI token",
+   "count": 1
+  },
+  {
+   "file": "scripts/probe_hosts.sh",
+   "field": "DOI token",
+   "count": 1
+  },
+  {
+   "file": "scripts/d1_index.py",
+   "field": "DOI token",
+   "count": 1
+  },
+  {
+   "file": "scripts/d1_coverage.py",
+   "field": "DOI token",
+   "count": 1
+  },
+  {
+   "file": "scripts/run.py",
+   "field": "DOI token",
+   "count": 1
+  },
+  {
+   "file": "scripts/ext_index.py",
+   "field": "DOI token",
+   "count": 1
+  },
+  {
+   "file": "scripts/s0/fetch_d1_lfs.sh",
+   "field": "DOI token",
+   "count": 1
+  },
+  {
+   "file": "scripts/s0/d1_git_dates.py",
+   "field": "DOI token",
+   "count": 1
+  },
+  {
+   "file": "scripts/s0/bench_diffusion_cpu.py",
+   "field": "DOI token",
+   "count": 1
+  },
+  {
+   "file": "scripts/s0/d1_replay_profile.py",
+   "field": "DOI token",
+   "count": 1
+  },
+  {
+   "file": "tests/test_data_integrity.py",
+   "field": "DOI token",
+   "count": 1
+  },
+  {
+   "file": "tests/test_masks_stats.py",
+   "field": "DOI token",
+   "count": 1
+  },
+  {
+   "file": "tests/test_model.py",
+   "field": "DOI token",
+   "count": 1
+  },
+  {
+   "file": "tests/test_ledger.py",
+   "field": "DOI token",
+   "count": 1
+  },
+  {
+   "file": "tests/test_metadata.py",
+   "field": "DOI token",
+   "count": 1
+  },
+  {
+   "file": "tests/conftest.py",
+   "field": "DOI token",
+   "count": 1
+  },
+  {
+   "file": "tests/test_conformal.py",
+   "field": "DOI token",
+   "count": 1
+  },
+  {
+   "file": "tests/test_schema.py",
+   "field": "DOI token",
+   "count": 1
+  },
+  {
+   "file": "experiments/s5r/__init__.py",
+   "field": "DOI token",
+   "count": 1
+  },
+  {
+   "file": "experiments/s5r/cand_rank.py",
+   "field": "DOI token",
+   "count": 1
+  },
+  {
+   "file": "experiments/s5r/cand_study.py",
+   "field": "DOI token",
+   "count": 1
+  },
+  {
+   "file": "experiments/s5r/run_rev.sh",
+   "field": "DOI token",
+   "count": 1
+  },
+  {
+   "file": "experiments/s5/common.py",
+   "field": "DOI token",
+   "count": 1
+  },
+  {
+   "file": "experiments/s5/gap_tamper.py",
+   "field": "DOI token",
+   "count": 1
+  },
+  {
+   "file": "experiments/s5/tables_s5.py",
+   "field": "DOI token",
+   "count": 1
+  },
+  {
+   "file": "experiments/s5/p6.py",
+   "field": "DOI token",
+   "count": 1
+  },
+  {
+   "file": "experiments/s5/manual_main_eval.sh",
+   "field": "DOI token",
+   "count": 1
+  },
+  {
+   "file": "experiments/s5/e1_downstream.py",
+   "field": "DOI token",
+   "count": 1
+  },
+  {
+   "file": "experiments/s5/__init__.py",
+   "field": "DOI token",
+   "count": 1
+  },
+  {
+   "file": "experiments/s5/analyze_d5.py",
+   "field": "DOI token",
+   "count": 1
+  },
+  {
+   "file": "experiments/s5/run_tgn.sh",
+   "field": "DOI token",
+   "count": 1
+  },
+  {
+   "file": "experiments/s5/rules.py",
+   "field": "DOI token",
+   "count": 1
+  },
+  {
+   "file": "experiments/s5/run_d5.sh",
+   "field": "DOI token",
+   "count": 1
+  },
+  {
+   "file": "experiments/s5/analyze_e23.py",
+   "field": "DOI token",
+   "count": 1
+  },
+  {
+   "file": "experiments/s5/d5_prep.py",
+   "field": "DOI token",
+   "count": 1
+  },
+  {
+   "file": "experiments/s5/mondrian.py",
+   "field": "DOI token",
+   "count": 1
+  },
+  {
+   "file": "experiments/s5/d5_extract.py",
+   "field": "DOI token",
+   "count": 1
+  },
+  {
+   "file": "experiments/s5/analyze_e1.py",
+   "field": "DOI token",
+   "count": 1
+  },
+  {
+   "file": "experiments/s5/e23_run.py",
+   "field": "DOI token",
+   "count": 1
+  },
+  {
+   "file": "experiments/s5/ledger_bench.py",
+   "field": "DOI token",
+   "count": 1
+  },
+  {
+   "file": "experiments/s5/queue.py",
+   "field": "DOI token",
+   "count": 1
+  },
+  {
+   "file": "experiments/s5/memo.py",
+   "field": "DOI token",
+   "count": 1
+  },
+  {
+   "file": "experiments/s5/figs_s5.py",
+   "field": "DOI token",
+   "count": 1
+  },
+  {
+   "file": "experiments/s5/analyze_uq.py",
+   "field": "DOI token",
+   "count": 1
+  },
+  {
+   "file": "experiments/s5/summarize.py",
+   "field": "DOI token",
+   "count": 1
+  },
+  {
+   "file": "experiments/s5/stats5.py",
+   "field": "DOI token",
+   "count": 1
+  },
+  {
+   "file": "experiments/s5/e1_run.py",
+   "field": "DOI token",
+   "count": 1
+  },
+  {
+   "file": "experiments/s5/prep_e1.py",
+   "field": "DOI token",
+   "count": 1
+  },
+  {
+   "file": "experiments/s5/p1.py",
+   "field": "DOI token",
+   "count": 1
+  },
+  {
+   "file": "experiments/s5/e1_r0.py",
+   "field": "DOI token",
+   "count": 1
+  },
+  {
+   "file": "experiments/s5/e1_metrics.py",
+   "field": "DOI token",
+   "count": 1
+  },
+  {
+   "file": "experiments/s5/e1_scores.py",
+   "field": "DOI token",
+   "count": 1
+  },
+  {
+   "file": "experiments/s5/run_e23_all.sh",
+   "field": "DOI token",
+   "count": 1
+  },
+  {
+   "file": "experiments/s6/queue_s6.py",
+   "field": "DOI token",
+   "count": 1
+  },
+  {
+   "file": "experiments/s6/analyze_s6.py",
+   "field": "DOI token",
+   "count": 1
+  },
+  {
+   "file": "experiments/s6/pub_magic.py",
+   "field": "DOI token",
+   "count": 1
+  },
+  {
+   "file": "experiments/s6/build_s6.py",
+   "field": "DOI token",
+   "count": 1
+  },
+  {
+   "file": "experiments/s6/pub_csdi.py",
+   "field": "DOI token",
+   "count": 1
+  },
+  {
+   "file": "experiments/s6/__init__.py",
+   "field": "DOI token",
+   "count": 1
+  },
+  {
+   "file": "experiments/s6/figs_s6.py",
+   "field": "DOI token",
+   "count": 1
+  },
+  {
+   "file": "experiments/s6/run_tgn.sh",
+   "field": "DOI token",
+   "count": 1
+  },
+  {
+   "file": "experiments/s6/text_s6.py",
+   "field": "DOI token",
+   "count": 1
+  },
+  {
+   "file": "experiments/s6/pub_tgn.py",
+   "field": "DOI token",
+   "count": 1
+  },
+  {
+   "file": "experiments/s6/tableS2_data.py",
+   "field": "DOI token",
+   "count": 1
+  },
+  {
+   "file": "experiments/s6/pub_magic_gap.py",
+   "field": "DOI token",
+   "count": 1
+  },
+  {
+   "file": "forengraph_gen/e3_build.py",
+   "field": "DOI token",
+   "count": 1
+  },
+  {
+   "file": "forengraph_gen/model.py",
+   "field": "DOI token",
+   "count": 1
+  },
+  {
+   "file": "forengraph_gen/leakage.py",
+   "field": "DOI token",
+   "count": 1
+  },
+  {
+   "file": "forengraph_gen/dryrun_e23.py",
+   "field": "DOI token",
+   "count": 1
+  },
+  {
+   "file": "forengraph_gen/replay.py",
+   "field": "DOI token",
+   "count": 1
+  },
+  {
+   "file": "forengraph_gen/model_attr.py",
+   "field": "DOI token",
+   "count": 1
+  },
+  {
+   "file": "forengraph_gen/stats.py",
+   "field": "DOI token",
+   "count": 1
+  },
+  {
+   "file": "forengraph_gen/masks.py",
+   "field": "DOI token",
+   "count": 1
+  },
+  {
+   "file": "forengraph_gen/dryrun_e1.py",
+   "field": "DOI token",
+   "count": 1
+  },
+  {
+   "file": "forengraph_gen/ledger.py",
+   "field": "DOI token",
+   "count": 1
+  },
+  {
+   "file": "forengraph_gen/__init__.py",
+   "field": "DOI token",
+   "count": 1
+  },
+  {
+   "file": "forengraph_gen/e2_build.py",
+   "field": "DOI token",
+   "count": 1
+  },
+  {
+   "file": "forengraph_gen/schema.py",
+   "field": "DOI token",
+   "count": 1
+  },
+  {
+   "file": "forengraph_gen/data.py",
+   "field": "DOI token",
+   "count": 1
+  },
+  {
+   "file": "forengraph_gen/splits.py",
+   "field": "DOI token",
+   "count": 1
+  },
+  {
+   "file": "forengraph_gen/provenance.py",
+   "field": "DOI token",
+   "count": 1
+  },
+  {
+   "file": "forengraph_gen/budget.py",
+   "field": "DOI token",
+   "count": 1
+  },
+  {
+   "file": "forengraph_gen/e1_build.py",
+   "field": "DOI token",
+   "count": 1
+  },
+  {
+   "file": "forengraph_gen/baselines.py",
+   "field": "DOI token",
+   "count": 1
+  },
+  {
+   "file": "forengraph_gen/graphs.py",
+   "field": "DOI token",
+   "count": 1
+  },
+  {
+   "file": "forengraph_gen/conformal.py",
+   "field": "DOI token",
+   "count": 1
+  },
+  {
+   "file": "tools/update_doi.py",
+   "field": "DOI token",
+   "count": 1
+  },
+  {
+   "file": "tools/check_metadata.py",
+   "field": "DOI token",
+   "count": 1
+  },
+  {
+   "file": "docs/model_card.md",
+   "field": "DOI token",
+   "count": 1
+  },
+  {
+   "file": "docs/schema.md",
+   "field": "DOI token",
+   "count": 1
+  },
+  {
+   "file": "docs/reproduce.md",
+   "field": "DOI token",
+   "count": 1
+  },
+  {
+   "file": "docs/data.md",
+   "field": "DOI token",
+   "count": 1
+  },
+  {
+   "file": "docs/ledger_schema.md",
+   "field": "DOI token",
+   "count": 1
+  },
+  {
+   "file": "docs/index.md",
+   "field": "DOI token",
+   "count": 1
+  },
+  {
+   "file": "CITATION.cff",
+   "field": "date-released",
+   "value": "2026-12-11"
+  },
+  {
+   "file": ".zenodo.json",
+   "field": "publication_date",
+   "value": "2026-12-11"
+  },
+  {
+   "file": ".zenodo.json",
+   "field": "doi",
+   "value": "10.5281/zenodo.25079281"
+  },
+  {
+   "file": "CHANGELOG.md",
+   "field": "release date",
+   "value": "2026-12-11"
+  },
+  {
+   "file": "/work/s10/final/ms/S10_Cover_letter_final_11-Dec-2026.docx",
+   "field": "DOI token (Code availability, Data availability, software reference, cover letter)",
+   "count": 1
+  },
+  {
+   "file": "/work/s10/final/ms/S10_Cover_letter_final_11-Dec-2026.pdf",
+   "field": "rebuilt PDF",
+   "ok": true
+  },
+  {
+   "file": "/work/s10/final/ms/S10_Manuscript_8-item_version_final_11-Dec-2026.docx",
+   "field": "DOI token (Code availability, Data availability, software reference, cover letter)",
+   "count": 2
+  },
+  {
+   "file": "/work/s10/final/ms/S10_Manuscript_8-item_version_final_11-Dec-2026.pdf",
+   "field": "rebuilt PDF",
+   "ok": true
+  },
+  {
+   "file": "/work/s10/final/ms/S10_Manuscript_final_11-Dec-2026.docx",
+   "field": "DOI token (Code availability, Data availability, software reference, cover letter)",
+   "count": 2
+  },
+  {
+   "file": "/work/s10/final/ms/S10_Manuscript_final_11-Dec-2026.pdf",
+   "field": "rebuilt PDF",
+   "ok": true
+  },
+  {
+   "file": "MANIFEST.sha256",
+   "field": "SHA-256 of every file",
+   "entries": 1148
+  }
+ ]
+}

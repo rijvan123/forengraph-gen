@@ -1,0 +1,1 @@
+{"s2_6": 0.331, "s2_12": 0.515, "s2_24": 0.644, "ranker_12": 0.889, "ranker_24": 0.945, "ranker_40": 0.955, "label": "measured on the E1 test cache, s5r/cand_study.py and s5r/cand_rank.py"}

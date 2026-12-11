@@ -1,0 +1,42 @@
+{
+ "datasets": {
+  "D1 Splunk attack_data (Windows logs, LFS)": {
+   "files": 1057,
+   "bytes": 8452939468,
+   "excluded": 1
+  },
+  "D1 Splunk attack_data (descriptors and pointer stubs)": {
+   "files": 1478,
+   "bytes": 888723,
+   "excluded": 0
+  },
+  "D2 MemMal-D2024": {
+   "files": 2,
+   "bytes": 19162217,
+   "excluded": 0
+  },
+  "D3 OTRF Security-Datasets": {
+   "files": 269,
+   "bytes": 130903656,
+   "excluded": 0
+  },
+  "D4 MOTIF (dataset/ only; MOTIF.7z never fetched)": {
+   "files": 5,
+   "bytes": 56716651,
+   "excluded": 0
+  },
+  "D5 PROVCON (Windows hosts; adopted at S4)": {
+   "files": 29,
+   "bytes": 72771987,
+   "excluded": 0
+  },
+  "MITRE ATT&CK Enterprise STIX": {
+   "files": 2,
+   "bytes": 55311447,
+   "excluded": 0
+  }
+ },
+ "ledger_entries": 2841,
+ "ledger_batches": 12,
+ "ledger_errors": []
+}

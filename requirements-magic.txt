@@ -1,0 +1,40 @@
+# Project : ForenGraph-GEN: Generative Temporal Heterogeneous Graph Intelligence for End-to-End Malware Evidence Reconstruction
+# Author  : Rijvan Beg <rijvan.beg@gmail.com>
+# Affil.  : Department of Computer Science and Engineering, SRM University-AP, Amaravati-522240, Andhra Pradesh, India
+# Code    : https://github.com/rijvan123/forengraph-gen
+# Archive : https://doi.org/10.5281/zenodo.25079281
+# Licence : MIT - Copyright (c) 2026 Rijvan Beg
+# Separate environment for the official MAGIC baseline (S6): Python 3.11, torch 2.2.1, dgl 2.1.0.
+# Frozen from the S6 virtual environment; install with: python3.11 -m venv venv_magic && venv_magic/bin/pip install -r requirements-magic.txt
+# Project : ForenGraph-GEN: Generative Temporal Heterogeneous Graph Intelligence for End-to-End Malware Evidence Reconstruction
+# Author  : Rijvan Beg <rijvan.beg@gmail.com>
+# Affil.  : Department of Computer Science and Engineering, SRM University-AP, Amaravati-522240, Andhra Pradesh, India
+# Code    : https://github.com/rijvan123/forengraph-gen
+# Archive : https://doi.org/10.5281/zenodo.25079281
+# Licence : MIT - Copyright (c) 2026 Rijvan Beg
+# Separate environment for the official MAGIC baseline (S6): Python 3.11, torch 2.2.1, dgl 2.1.0.
+# Frozen from the S6 virtual environment; install with: python3.11 -m venv venv_magic && venv_magic/bin/pip install -r requirements-magic.txt
+# Project : ForenGraph-GEN: Generative Temporal Heterogeneous Graph Intelligence for End-to-End Malware Evidence Reconstruction
+# Author  : Rijvan Beg <rijvan.beg@gmail.com>
+# Affil.  : Department of Computer Science and Engineering, SRM University-AP, Amaravati-522240, Andhra Pradesh, India
+# Code    : https://github.com/rijvan123/forengraph-gen
+# Archive : https://doi.org/10.5281/zenodo.25079281
+# Licence : MIT - Copyright (c) 2026 Rijvan Beg
+# Separate environment for the official MAGIC baseline (S6): Python 3.11, torch 2.2.1, dgl 2.1.0.
+# Frozen from the S6 virtual environment; install with: python3.11 -m venv venv_magic && venv_magic/bin/pip install -r requirements-magic.txt
+# Project : ForenGraph-GEN: Generative Temporal Heterogeneous Graph Intelligence for End-to-End Malware Evidence Reconstruction
+# Author  : Rijvan Beg <rijvan.beg@gmail.com>
+# Affil.  : Department of Computer Science and Engineering, SRM University-AP, Amaravati-522240, Andhra Pradesh, India
+# Code    : https://github.com/rijvan123/forengraph-gen
+# Archive : https://doi.org/10.5281/zenodo.25079281
+# Licence : MIT - Copyright (c) 2026 Rijvan Beg
+# Separate environment for the official MAGIC baseline (S6): Python 3.11, torch 2.2.1, dgl 2.1.0.
+# Frozen from the S6 virtual environment; install with: python3.11 -m venv venv_magic && venv_magic/bin/pip install -r requirements-magic.txt
+# Project : ForenGraph-GEN: Generative Temporal Heterogeneous Graph Intelligence for End-to-End Malware Evidence Reconstruction
+# Author  : Rijvan Beg <rijvan.beg@gmail.com>
+# Affil.  : Department of Computer Science and Engineering, SRM University-AP, Amaravati-522240, Andhra Pradesh, India
+# Code    : https://github.com/rijvan123/forengraph-gen
+# Archive : https://doi.org/10.5281/zenodo.25079281
+# Licence : MIT - Copyright (c) 2026 Rijvan Beg
+# Separate environment for the official MAGIC baseline (S6): Python 3.11, torch 2.2.1, dgl 2.1.0.
+# Frozen from the S6 virtual environment; install with: python3.11 -m venv venv_magic && venv_magic/bin/pip install -r requirements-magic.txt
